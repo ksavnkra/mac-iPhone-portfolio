@@ -1,0 +1,206 @@
+@font-face {
+  font-family: Inter;
+  src: url(assets/Inter.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --jet: #000;
+  --glass: rgb(30 30 32 / .8);
+  --text: #f5f5f7;
+  --dim: #a1a1a6;
+  --line: rgb(255 255 255 / .12);
+  --crimson: #c8102e;
+  --mustard: #e0a526;
+  color-scheme: dark;
+  /* Real San Francisco on Apple devices, Inter elsewhere. */
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, Inter, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+
+body {
+  height: 100dvh;
+  overflow: hidden;
+  color: var(--text);
+  background: var(--jet) url(assets/wallpaper-day.webp) center / cover;
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(75deg, rgb(0 0 0 / .72), rgb(0 0 0 / .3));
+}
+body.night { background-image: url(assets/wallpaper-night.webp); }
+
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+a { color: var(--mustard); text-underline-offset: 3px; overflow-wrap: anywhere; }
+:focus-visible { outline: 2px solid var(--mustard); outline-offset: 2px; }
+.window:focus { outline: none; }
+iframe { border: 0; display: block; width: 100%; color-scheme: normal; }
+
+/* Menu bar */
+.menubar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 2;
+  height: 32px;
+  padding: 0 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  background: rgb(0 0 0 / .35);
+  backdrop-filter: blur(24px);
+}
+.menubar nav { display: flex; align-items: center; gap: 2px; }
+.menubar button { height: 26px; padding: 0 9px; border-radius: 6px; }
+.menubar button:hover { background: rgb(255 255 255 / .18); }
+.menubar button:active { background: var(--crimson); }
+.menubar img { display: block; height: 15px; }
+.menubar strong { padding: 0 9px; font-weight: 650; }
+.menubar time { font-variant-numeric: tabular-nums; }
+
+/* Desktop */
+.hello { position: fixed; left: clamp(20px, 5vw, 80px); bottom: 130px; max-width: 75vw; }
+.hello h1 { font-size: clamp(3rem, 9vw, 8rem); line-height: .95; letter-spacing: -.045em; font-weight: 700; text-wrap: balance; }
+.hello p { margin-top: 18px; font-size: clamp(1.05rem, 1.6vw, 1.4rem); }
+.sticky {
+  position: fixed;
+  top: 64px;
+  right: 36px;
+  width: 190px;
+  min-height: 170px;
+  padding: 26px 16px 16px;
+  color: #1d1500;
+  background: linear-gradient(#c98f17 14px, var(--mustard) 14px);
+  box-shadow: 0 10px 24px rgb(0 0 0 / .35);
+}
+
+/* Windows. The container is a stacking context, so windows never cover the menu bar or Dock. */
+#windows { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
+.window {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  min-width: 280px;
+  min-height: 180px;
+  max-width: calc(100vw - 16px);
+  max-height: calc(100dvh - 130px);
+  overflow: hidden;
+  resize: both;
+  pointer-events: auto;
+  border-radius: 18px;
+  background: var(--glass);
+  backdrop-filter: blur(40px) saturate(1.6);
+  box-shadow: 0 0 0 1px var(--line), 0 12px 30px rgb(0 0 0 / .4);
+}
+.window.active { box-shadow: 0 0 0 1px var(--line), 0 30px 80px rgb(0 0 0 / .65); }
+.window.zoomed { left: 8px !important; top: 40px !important; width: calc(100vw - 16px) !important; height: calc(100dvh - 140px) !important; max-height: none; resize: none; }
+
+.titlebar { flex: none; height: 44px; padding: 0 12px; display: flex; align-items: center; user-select: none; touch-action: none; }
+.titlebar span { flex: 1; margin-right: 72px; text-align: center; font-size: 13px; font-weight: 600; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.active .titlebar span { color: var(--text); }
+.light { width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; }
+.light::before { content: ''; width: 13px; height: 13px; border-radius: 50%; background: #5a5a5e; }
+.active .close::before, .titlebar:hover .close::before { background: #ff5f57; }
+.active .min::before, .titlebar:hover .min::before { background: #febc2e; }
+.active .zoom::before, .titlebar:hover .zoom::before { background: #28c840; }
+
+.body { flex: 1; min-height: 0; overflow: auto; padding: 12px 28px 28px; }
+.body h2 { font-size: 1.45rem; line-height: 1.2; letter-spacing: -.02em; }
+.body p { margin-top: 10px; max-width: 65ch; }
+.dim, dt { color: var(--dim); }
+dl { margin-top: 18px; display: grid; grid-template-columns: auto 1fr; gap: 10px 20px; }
+dd { margin: 0; }
+
+.projects { list-style: none; padding: 0; }
+.projects li { padding: 18px 0; border-top: 1px solid var(--line); }
+.projects li:first-child { border: 0; padding-top: 0; }
+.projects h2 { font-size: 1.15rem; }
+.projects p { margin-top: 4px; }
+.projects a { display: inline-block; margin-top: 8px; }
+
+.terminal { background: rgb(0 0 0 / .9); }
+.terminal .body { font: 14px/1.6 ui-monospace, 'SF Mono', Menlo, monospace; }
+.terminal .prompt { color: var(--mustard); }
+
+.flush .body { padding: 0; display: flex; flex-direction: column; overflow: hidden; }
+.flush iframe { flex: 1; min-height: 0; }
+.flush .bar { margin: 0; padding: 10px 20px; }
+
+.spotify { background: #121212; }
+.spotify .body { flex-direction: row; gap: 8px; padding: 0 8px 8px; }
+.spotify nav { flex: none; width: 230px; overflow: auto; }
+.spotify nav button { width: 100%; padding: 8px; display: flex; align-items: center; gap: 12px; text-align: left; font-size: 14px; line-height: 1.3; border-radius: 8px; }
+.spotify nav button:hover { background: #1f1f1f; }
+.spotify nav button[aria-current] { background: #2a2a2a; }
+.spotify nav [aria-current] span { color: #1ed760; }
+.spotify nav img { flex: none; border-radius: 4px; object-fit: cover; }
+.spotify iframe { height: 100%; min-width: 0; }
+
+.files { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+.files button { width: 100%; padding: 10px 6px; border-radius: 10px; font-size: 13px; overflow-wrap: anywhere; }
+.files button:hover { background: rgb(255 255 255 / .09); }
+.files button:active { background: var(--crimson); }
+.files img { display: block; height: 72px; margin: 0 auto 8px; }
+.files .photo { border: 3px solid #fff; border-radius: 3px; }
+
+figure img { display: block; width: 100%; border-radius: 8px; }
+figcaption { margin-top: 14px; }
+pre { font: inherit; white-space: pre-wrap; font-variant-numeric: tabular-nums; }
+
+/* Dock */
+.dock {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  z-index: 2;
+  translate: -50%;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  padding: 8px 10px 12px;
+  border-radius: 24px;
+  background: rgb(60 60 64 / .45);
+  backdrop-filter: blur(30px) saturate(1.6);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / .16);
+}
+.dock hr { align-self: stretch; margin: 4px 4px; border: 0; border-left: 1px solid rgb(255 255 255 / .25); }
+.dock button { position: relative; transform-origin: bottom; transition: scale .16s ease-out; }
+.dock img { display: block; width: clamp(38px, 9vw, 58px); aspect-ratio: 1; object-fit: contain; }
+.dock button::before {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  translate: -50%;
+  padding: 3px 9px;
+  font-size: 11px;
+  border-radius: 6px;
+  background: rgb(30 30 32 / .95);
+  opacity: 0;
+  pointer-events: none;
+}
+.dock button:hover::before, .dock button:focus-visible::before { opacity: 1; }
+.dock .running::after { content: ''; position: absolute; bottom: -7px; left: calc(50% - 2px); width: 4px; height: 4px; border-radius: 50%; background: var(--text); }
+@media (hover: hover) {
+  .dock button:hover { scale: 1.32; margin: 0 9px; }
+  .dock button:hover + button, .dock button:has(+ button:hover) { scale: 1.14; margin: 0 4px; }
+}
+
+@media (max-width: 700px) {
+  .menubar { padding: 0 4px; }
+  .menubar strong, .menubar time { display: none; }
+  .dock { gap: 3px; }
+  .hello { bottom: 120px; max-width: 90vw; }
+  .sticky { right: 20px; }
+  .window { left: 8px !important; top: 40px !important; width: calc(100vw - 16px) !important; resize: none; }
+  .body { padding: 8px 20px 20px; }
+  .spotify .body { flex-direction: column; }
+  .spotify nav { width: auto; display: flex; }
+  .spotify nav button { width: 170px; flex: none; }
+}
+@media (prefers-reduced-motion: reduce) { .dock button { transition: none; } }

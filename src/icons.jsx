@@ -1,0 +1,33 @@
+// 24x24 line glyphs in the style of SF Symbols.
+const GLYPHS = {clock:'<circle cx="12" cy="12" r="9"/><path d="M12 6.5V12H8"/>',folder:'<path d="M3 18V6.5A1.5 1.5 0 0 1 4.500 5h4l2 2h9A1.500 1.500 0 0 1 21 8.500V18a1.500 1.500 0 0 1-1.500 1.500h-15A1.500 1.500 0 0 1 3 18zM3 10h18"/>',home:'<path d="M3 11.500 12 4l9 7.500M5.500 10v9.500h13V10M10 19.500V14h4v5.500"/>',doc:'<path d="M6 3h8l5 5v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v5h5"/>',trash:'<path d="M4 6.500h16M9 6V4h6v2M6 6.500 7 20h10l1-13.500M10 10v7M14 10v7"/>',cloud:'<path d="M7 18.500a4 4 0 0 1-.5-8A5.500 5.500 0 0 1 17 9.500a4.500 4.500 0 0 1 .5 9z"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/>',L:'<path d="m14.500 5-7 7 7 7"/>',Rr:'<path d="m9.500 5 7 7-7 7"/>',search:'<circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/>',grid:'<rect x="4" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="1.500"/>',list:'<path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01" stroke-width="2"/>',cols:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14M15 5v14"/>',gal:'<rect x="4" y="4" width="16" height="10" rx="2"/><path d="M4 19h2.500M9 19h2M13.500 19h2M18 19h2" stroke-width="2.200"/>',share:'<path d="M8 9H6v11h12V9h-2M12 15V3M8.500 6 12 2.800 15.500 6"/>',more:'<path d="M5.500 12h.01M12 12h.01M18.500 12h.01" stroke-width="3"/>',sidebar:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M9 5v14M5.500 8.500h1M5.500 11.500h1"/>',tag:'<path d="M3.500 11V4.500h7L20 14l-6.500 6.500z"/><path d="M7.500 8.500h.01" stroke-width="2.500"/>',zi:'<circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5M10.500 8v5M8 10.500h5"/>',zo:'<circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5M8 10.500h5"/>',pen:'<circle cx="12" cy="12" r="9"/><path d="m8.500 15.500.8-3 5-5 2.200 2.200-5 5z"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.500h.01" stroke-width="2"/>',dl:'<path d="M12 3v11M8 10.500l4 4 4-4M4 16v4h16v-4"/>',person:'<circle class="f" cx="12" cy="8" r="4.500"/><path class="f" d="M3.500 21c0-5 4-7.500 8.500-7.500s8.500 2.500 8.500 7.500z"/>',msg:'<path class="f" d="M12 4c-5.500 0-9.500 3.300-9.500 7.500 0 2.500 1.300 4.500 3.500 5.800-.2 1.200-.8 2.200-1.800 3.200 2-.1 3.700-.8 5-1.800.9.200 1.800.300 2.800.300 5.500 0 9.500-3.300 9.500-7.500S17.500 4 12 4z"/>',mail:'<path class="f" d="M3 6.500h18l-9 6.500zM2.500 8.300 12 15l9.500-6.700V18h-19z"/>',phone:'<path class="f" d="M7 3 10 8 8 10.500c1 2.300 3.200 4.500 5.500 5.500L16 14l5 3c-.5 2.500-2 4-4 4C10 21 3 14 3 7c0-2 1.500-3.500 4-4z"/>',vid:'<path class="f" d="M3 7h12v10H3zM16.500 10.500 21.500 7v10l-5-3.500z"/>',mic:'<rect class="f" x="9" y="2.500" width="6" height="12" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3.500M8.500 21.500h7"/>',play:'<path class="f" d="M7 4v16l13-8z"/>',pause:'<path class="f" d="M7 4h3.500v16H7zM13.500 4H17v16h-3.500z"/>',next:'<path class="f" d="M5 4v16l11-8zM16.500 4H19v16h-2.500z"/>',prev:'<path class="f" d="M19 4v16L8 12zM5 4h2.500v16H5z"/>',shuf:'<path d="M3 7h3.500l10 10H21M3 17h3.500l3-3M13.500 10l3-3H21M18.500 4.500 21 7l-2.500 2.500M18.500 14.500 21 17l-2.500 2.500"/>',rep:'<path d="M4 12V9a2.500 2.500 0 0 1 2.500-2.500H20M17.500 4 20 6.500 17.500 9M20 12v3a2.500 2.500 0 0 1-2.500 2.500H4M6.500 20 4 17.500 6.500 15"/>',vol:'<path class="f" d="M3 9h4l5-4.500v15L7 15H3z"/><path d="M15 9c1.500 2 1.500 4 0 6M17.500 6.500c3 3.500 3 7.500 0 11"/>',wifi:'<path d="M2.500 9.500c5.500-5 13.500-5 19 0M6 13.300c3.500-3 8.500-3 12 0" stroke-width="2.400"/><path class="f" d="M9 16.300c1.700-1.500 4.300-1.500 6 0L12 19.500z"/>',bt:'<path d="m7 7.500 10 9L12 21V3l5 4.500-10 9"/>',bat:'<path class="f" d="m12 9-1-2.200-.7 2.400C8 8.300 5 7.800 2 8.700c1.600 1 2.400 2.600 2.400 4.400 1.500-.6 2.900-.2 3.700 1 1.400-.4 2.900.6 3.900 3 1-2.400 2.500-3.400 3.900-3 .8-1.200 2.200-1.600 3.700-1 0-1.800.8-3.400 2.400-4.400-3-.9-6-.4-8.300.5L13 6.800z"/>',moon:'<path class="f" d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/>',sun:'<circle class="f" cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M5.600 18.400 7 17M17 7l1.400-1.400" stroke-width="2"/>',air:'<circle class="f" cx="12" cy="14" r="2"/><path d="M8.500 17.500a5 5 0 1 1 7 0M6 20.500a9 9 0 1 1 12 0" />',check:'<path d="m5 12.500 4.500 5L19 6.500" stroke-width="2.200"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>',plus:'<path d="M12 5v14M5 12h14"/>',ud:'<path d="m8 9.500 4-4 4 4M8 14.500l4 4 4-4" stroke-width="2"/>',lib:'<path d="M4 4v16M9 4v16M14 4.500l6 15"/>',al:'<path d="M4 6h16M4 10h10M4 14h16M4 18h10"/>',ac:'<path d="M4 6h16M7 10h10M4 14h16M7 18h10"/>',ar:'<path d="M4 6h16M10 10h10M4 14h16M10 18h10"/>',lock:'<rect class="f" x="5" y="10.500" width="14" height="10" rx="2"/><path d="M8 10.500V8a4 4 0 0 1 8 0v2.500"/>',up:'<path d="M12 20V5M6 10.500 12 4.500l6 6" stroke-width="2.200"/>'};
+
+export const Icon = ({ name }) => <svg className="ic" viewBox="0 0 24 24" aria-hidden="true" dangerouslySetInnerHTML={{ __html: GLYPHS[name] }} />;
+
+export const appIcon = (name) => `assets/icons/${name}.webp`;
+
+export const FolderIcon = () => (
+  <svg viewBox="0 0 68 54" className="folder" aria-hidden="true">
+    <path d="M3 4a4 4 0 0 1 4-4h15c2 0 3 .6 4 2l2 2.5h33a4 4 0 0 1 4 4V30H3z" fill="#5fa9da" />
+    <rect x="5.5" y="6.5" width="57" height="20" rx="1.5" fill="#e9f3f9" />
+    <rect x="2" y="10" width="64" height="44" rx="4" fill="#78bde8" />
+    <path d="M5 10.5h58" stroke="#c4e8fb" strokeWidth=".8" />
+  </svg>
+);
+
+export const PaperIcon = ({ label, image }) => (
+  <svg viewBox="0 0 52 66" className="paper" aria-hidden="true">
+    <path d="M3 0h31l18 18v45a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" fill="#f6f6f7" />
+    <path d="M34 0v15a3 3 0 0 0 3 3h15z" fill="#cfcfd5" />
+    {image
+      ? <image href={image} x="12" y="24" width="28" height="28" />
+      : <text x="26" y="53" textAnchor="middle" fontSize="11" fontWeight="600" fill="#8e8e93">{label}</text>}
+  </svg>
+);
+
+export const PdfIcon = () => (
+  <svg viewBox="0 0 52 67" className="paper" aria-hidden="true">
+    <path fill="#fff" d="M0 0h52v67H0z" />
+    <path fill="#1d1d1f" d="M6 6h20v3H6zM6 18h11v2H6zM6 32h11v2H6zM6 46h11v2H6z" />
+    <path fill="#b5b5bb" d="M6 11h28v1.3H6zM6 22h40v1H6zM6 25h36v1H6zM6 28h24v1H6zM6 36h40v1H6zM6 39h38v1H6zM6 42h20v1H6zM6 50h40v1H6zM6 53h30v1H6z" />
+  </svg>
+);

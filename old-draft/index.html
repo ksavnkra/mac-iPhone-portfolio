@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link rel="icon" href="assets/icons/finder.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="menubar">
+    <nav aria-label="Main">
+      <button data-open="mac" aria-label="About this Mac"><img src="assets/icons/apple.svg" alt=""></button>
+      <strong data-name></strong>
+      <button data-open="about">About</button>
+      <button data-open="projects">Projects</button>
+      <button data-open="skills">Skills</button>
+      <button data-open="resume">Résumé</button>
+      <button data-open="contact">Contact</button>
+    </nav>
+    <time id="clock"></time>
+  </header>
+
+  <main>
+    <div class="hello">
+      <h1 data-name></h1>
+      <p id="role"></p>
+    </div>
+    <p class="sticky" id="sticky">Everything you need is in the menu bar.<br><br>Please stay out of the Trash.</p>
+    <div id="windows"></div>
+  </main>
+
+  <nav class="dock" aria-label="Dock">
+    <button data-open="projects" aria-label="Projects"><img src="assets/icons/finder.webp" alt=""></button>
+    <button data-open="about" aria-label="About"><img src="assets/icons/notes.webp" alt=""></button>
+    <button data-open="skills" aria-label="Skills"><img src="assets/icons/terminal.webp" alt=""></button>
+    <button data-open="resume" aria-label="Résumé"><img src="assets/icons/preview.webp" alt=""></button>
+    <button data-open="contact" aria-label="Contact"><img src="assets/icons/mail.webp" alt=""></button>
+    <button data-open="spotify" aria-label="Spotify"><img src="assets/icons/spotify.webp" alt=""></button>
+    <hr>
+    <button data-open="trash" aria-label="Trash"><img src="assets/icons/trash.webp" alt=""></button>
+  </nav>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#05070d"/><stop offset="1" stop-color="#29304a"/></linearGradient>
+<pattern id="w" width="14" height="18" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="4" height="6" fill="#e0a526" opacity=".55"/></pattern></defs>
+<path fill="url(#s)" d="M0 0h480v320H0z"/>
+<circle cx="331" cy="122" r="68" fill="#efe3bd"/><circle cx="308" cy="104" r="11" fill="#d9cba0"/><circle cx="360" cy="150" r="8" fill="#d9cba0"/>
+<path fill="#121725" d="M0 190h46v-34h40v60h34v-96h12V92h6v28h34v110h30v-50h44v140H0z"/>
+<path fill="url(#w)" d="M0 196h42v124H0zM92 222h28v98H92zM126 126h40v194h-40zM206 186h36v134h-36z"/>
+<path fill="#06080e" d="M236 238h-26l-16-12 8-12 20 8h258v98H236z"/>
+<path fill="#06080e" d="M284 224c4-34 16-52 34-62l-3-32 10 14h13l10-14-3 32c18 10 31 30 36 62z"/>
+<g stroke="#aab4d0" stroke-width=".8" opacity=".35"><path d="m40 20-12 40m92-50-12 40m82 10-12 40M250 20l-12 40m202-30-12 40m-20 60-12 40M70 110l-12 40m212-10-12 40m202 0-12 40M160 200l-12 40"/></g>
+</svg>
