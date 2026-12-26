@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import { SITE } from './content.js';
 import { useDesktop } from './desktop.js';
 import { appIcon, Icon } from './icons.jsx';
-import { library } from './music.js';
 
 // First match wins. The last part is what to start, or a function of the desktop.
 const secret = 'I can’t discuss that. I can open the resume, which leaves out the nights.';
@@ -18,7 +17,7 @@ const commands = [
   [/message|alfred/i, 'He writes a lot.', 'messages'],
   [/pause|stop/i, 'Paused.', (d) => d.music.pause()],
   [/next|skip/i, 'Skipping.', (d) => d.music.skip(1)],
-  [/music|song|play|spotify/i, 'Playing your music. Something dark, I assume.', (d) => { d.open('spotify'); if (!d.music.playing) d.music.now ? d.music.toggle() : d.music.play(library.Playlists[0].tracks[0], library.Playlists[0]); }],
+  [/music|song|play|spotify/i, 'Playing your music. Something dark, I assume.', (d) => { d.open('spotify'); if (!d.music.playing) d.music.toggle(); }],
   [/contact|email|e-mail|reach|hire|linkedin|github/i, 'Here’s how to get in touch.', 'contact'],
   [/skill|language|framework|tool/i, 'Here are the skills.', 'skills'],
   [/trash|bin|clue|secret/i, 'You didn’t get this from me.', 'trash'],

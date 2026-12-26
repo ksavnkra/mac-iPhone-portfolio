@@ -1,0 +1,1562 @@
+{
+ "name": "nakra",
+ "url": "https://open.spotify.com/user/q0oqu6cmwfm61m3ryo5knei93",
+ "image": "assets/spotify/me.jpg",
+ "color": "#667988",
+ "total": 5,
+ "playlists": [
+  {
+   "name": "while it compiles",
+   "by": "nakra",
+   "url": "",
+   "total": 16,
+   "cover": "assets/spotify/while-it-compiles.jpg",
+   "color": "rgb(136 40 32)",
+   "tracks": [
+    "2X485T9Z5Ly0xyaghN73ed",
+    "0VjIjW4GlUZAMYd2vXMi3b",
+    "5hM5arv9KDbCHS0k9uqwjr",
+    "3dhjNA0jGA8vHBQ1VdD6vV",
+    "6K4t31amVTZDgR3sKmwUJJ",
+    "5QO79kh1waicV47BqGRL3g",
+    "5JWPUEov2wlX7c0jhYZpeB",
+    "7MXVkk9YMctZqd1Srtv4MB",
+    "52ojopYMUzeNcudsoz7O9D",
+    "7z7kvUQGwlC6iOl7vMuAr9",
+    "3LbZIhU0smEU5SUnxod4j4",
+    "2p8IUWQDrpjuFltbdgLOag",
+    "0LtOwyZoSNZKJWHqjzADpW",
+    "3KyKxJ4P3pVCgaZwaq2rUC",
+    "5M4yti0QxgqJieUYaEXcpw",
+    "0sTBOp1hdayTjw6UOyPyi6"
+   ]
+  },
+  {
+   "name": "11:11🧿",
+   "by": "nakra",
+   "url": "https://open.spotify.com/playlist/0BRF0JC8onk802xchZcmLR",
+   "total": 27,
+   "cover": "assets/spotify/0BRF0JC8onk802xchZcmLR.jpg",
+   "color": "rgb(83 83 83)",
+   "tracks": [
+    "32765xcLM1fd6wQIpkN9A0",
+    "3ySVdXje5nm31d7vL3jNV3",
+    "1OEmd2iXU8pWG7CrKNpGUg",
+    "6sfVSlvCl5evgokuWNrHbE",
+    "7IEww1rwWe1scos6rarOYh",
+    "3HiobOOpSpMsi95WBKPBYk",
+    "4r8JqkhpTb5tzSKKHnVJIJ",
+    "6TFESXMfJJWwccviaxGAMa",
+    "3XQ15TDH5wMJMJr0X6u2Yc",
+    "6U7K35NrdOzxUbh4nuuz7U",
+    "4RCd3Gdtt3dNedof64hqRD",
+    "2k7RoJQR0mi8WVWK0Och93",
+    "3MVPReTwLNOBFb6KjiIRNM",
+    "2iGnFW7m517taq3AJIE6DK",
+    "7jDKrOCSA26DfGy3ZAVVoI",
+    "1ocYa8PoVd5e2vPn0xHJcA",
+    "0gPgdRfB4jdGrlyXS0Vx78",
+    "7KzGAwJRYS9KLMuVnStqYN",
+    "4iFPsNzNV7V9KJgcOX7TEO",
+    "6udC4b4jOSnHb9ItnXgKLR",
+    "75p6BrziB5urmwPCeXl3y7",
+    "10ds7gidDqEORLayc77ABS",
+    "6ABHr8kYCws5z6gC9Lwith",
+    "3ECmV07yH51O27hBi05Pjy",
+    "2tbdNon1QgHoH0Y0HAxuna"
+   ]
+  },
+  {
+   "name": "psyche that's the wrong number",
+   "by": "nakra",
+   "url": "https://open.spotify.com/playlist/6dRvHvSGybooeVkXpR2VPW",
+   "total": 40,
+   "cover": "assets/spotify/6dRvHvSGybooeVkXpR2VPW.jpg",
+   "color": "rgb(83 83 83)",
+   "tracks": [
+    "1bTmG9Oir37ggslW0sl4c6",
+    "5WC9V74xbm8azjRTi9NITT",
+    "3NLuRwdC33GHNouWUa0CUT",
+    "4GNzbPObplBCrKJC8HhtoU",
+    "10II1rvNjfCQkksb7SfvMb",
+    "3s84oBK0rSjmuqLWonFLUn",
+    "7vlp8Bdy7VkhtCLBBz4srm",
+    "5mnpMkzp3Z2RCCbwIEZCbv",
+    "3xLMFWoTmUzkaIEbnxKEpm",
+    "6LHhaWs0HzuPhflDWiVtp1",
+    "34lfu3S4fIcKZRNXzbdbo7",
+    "7pjCu468Y6nvoPSe9GTn21",
+    "6qZjcaPcEs7AhqpP1xSEIK",
+    "5wey8irPoJiNqpYViPvxvC",
+    "0SzDVyiiUDpuhzrphnoejr",
+    "6eHKoMFFoMJ4cWwPscl382",
+    "1Vv93qCC50ckZdeXh7Etln",
+    "7H3bV5VsjmGfXdZHRqxH89",
+    "6hRvewF5MRAsqqxnNs3z2b",
+    "7fm5r6dD04emTplbHD5wDP",
+    "658QJ4p8WcbT3O7iWLpO1D",
+    "1nB6VmrPybx4xwkL80OqdA",
+    "6qwEeAl6Cl32odNr2GIMjm",
+    "47enw9R1hdkfuxeSjoDQ0N",
+    "7I4ibsZgwuf46g0xHuTC8s",
+    "4h3KlpOEXS6FxIpab6EKlf",
+    "3HsFSrIsbO54TFDfG66pZm",
+    "2ggqfj97qyiORmXoVFzP5j",
+    "08TvXzt1TIVVQyIoQphndN",
+    "2Vc6NJ9PW9gD9q343XFRKx"
+   ]
+  },
+  {
+   "name": "दुख/दर्द/पीड़ा।",
+   "by": "nakra",
+   "url": "https://open.spotify.com/playlist/2xQvWKHtkNiNHiTh252LQo",
+   "total": 19,
+   "cover": "assets/spotify/2xQvWKHtkNiNHiTh252LQo.jpg",
+   "color": "rgb(95 125 125)",
+   "tracks": [
+    "0fCQRUbk8LIQTdQYGNtGyv",
+    "7LGgRybx6vnACSRnYcGmMl",
+    "4vgCpNUUcpEIBifidhQOnR",
+    "1SdMHj6tJp2YZ5INflJR1T",
+    "3beYHVCFKzbdNjJqjKeYpM",
+    "0d1JQdBaeetUo8xAiKCT3C",
+    "18YHbIhrleUkKKj2DvEp79",
+    "5oYRr51VatOtkFeEOursuZ",
+    "2zT6KfK583MkcLIHLBO8De",
+    "4AxDYrqkPUftbqS63Q0qWh",
+    "4mBmsPcPa1Eu4LDTHq55Ab",
+    "6815JZ7XTMyTDIP6DwlAKF",
+    "6GQK4G5o60E8YA18DGpAzv",
+    "4y5mqhrI0tdYI4M3EFluxP",
+    "4IGfpRPTnhzZyL74Ilubrb",
+    "0gWDDSHXescfwtvkx6pYJQ",
+    "1afITFFlf2Sg7JVhND5RZK",
+    "3ECmV07yH51O27hBi05Pjy",
+    "6LpswW9691XT9OjVSvDU6G"
+   ]
+  },
+  {
+   "name": "Status on Matchmaking!!",
+   "by": "nakra",
+   "url": "https://open.spotify.com/playlist/6zdWQvku05eCSSULst4TC2",
+   "total": 181,
+   "cover": "assets/spotify/6zdWQvku05eCSSULst4TC2.jpg",
+   "color": "rgb(72 48 56)",
+   "tracks": [
+    "2jRmKc69qzGKzGU9SdH5u7",
+    "0hsl5A7PsMB5i4alm7ozIu",
+    "0nhVrTiCGiGRCoZOJiWzm1",
+    "63h44N1oLElnzut7RxZt6Z",
+    "1Kp6WFxRzc0sRBmGSgIYat",
+    "0BSjMgK9Z1d30F5mUc3nET",
+    "5dqrgmHHBuUzwYKBXJuIm0",
+    "18czZN7uruOjftj71Kt8oj",
+    "6TkwBmyNs21ihKTi8Bp0eo",
+    "0WLhJ2NBuZHuoHY8pLVHJ0",
+    "2QbGvQssb0VLLS4x5NOmyJ",
+    "1nMYtxDrONcoGnKRvxTwPv",
+    "6BaPKXyFeolh5X3oqZGs48",
+    "6gi6y1xwmVszDWkUqab1qw",
+    "2t8yVaLvJ0RenpXUIAC52d",
+    "5de9Ho64dovuQI8Uhn5gPD",
+    "4h5N4KyWZMtpeH9vhXSXjd",
+    "43TP6JCWXgkc2D7Xjz5hBr",
+    "7FIWs0pqAYbP91WWM0vlTQ",
+    "6or1bKJiZ06IlK0vFvY75k",
+    "7FjKU2mfpEpvKIbx8naZRk",
+    "0IGQvkMGwRuL0wWzVQw1Bc",
+    "0Q0Hzu4ZVmcXw5BCKkygyF",
+    "6HZILIRieu8S0iqY8kIKhj",
+    "1EaKU4dMbesXXd3BrLCtYG",
+    "4jaH6whRB6Zgy5EzvKN5ZL",
+    "0uFNdjWpogmaJYp2zlNJj5",
+    "30z4LVkScpeNhwHFIB8Ewa",
+    "63TyoT9Ee03rQxv8xmdJ2l",
+    "2OKo7g3KfmCt3kyLvUAL0g"
+   ]
+  }
+ ],
+ "songs": {
+  "32765xcLM1fd6wQIpkN9A0": {
+   "title": "Hasi - Male Version",
+   "artists": [
+    "Ami Mishra",
+    "Kunaal Vermaa"
+   ],
+   "album": "Hamari Adhuri Kahani (Original Motion Picture Soundtrack)",
+   "length": "4:32",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02051fe40d22813af67a3391d7",
+   "preview": "https://p.scdn.co/mp3-preview/b2568f8c707640fdcb67ce663ceb7e6efd03ff5a.mp3",
+   "youtube": "68Xh6j__cSM"
+  },
+  "3ySVdXje5nm31d7vL3jNV3": {
+   "title": "Galliyan",
+   "artists": [
+    "Ankit Tiwari",
+    "Manoj Muntashir"
+   ],
+   "album": "Ek Villain",
+   "length": "5:40",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a2ef89ae0f8d1848081c1449",
+   "preview": "https://p.scdn.co/mp3-preview/977c8127cce9121dedd3f6604b8ca0b978909cfa.mp3",
+   "youtube": "i-EXgX279wU"
+  },
+  "1OEmd2iXU8pWG7CrKNpGUg": {
+   "title": "Humdard",
+   "artists": [
+    "Arijit Singh",
+    "Mithoon"
+   ],
+   "album": "Ek Villain",
+   "length": "4:20",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a2ef89ae0f8d1848081c1449",
+   "preview": "https://p.scdn.co/mp3-preview/380039e0dd0258317ebf486f27f49ae62f375ff2.mp3",
+   "youtube": "FJ55SHCzt88"
+  },
+  "6sfVSlvCl5evgokuWNrHbE": {
+   "title": "Pani Da Rang Male (From \"Vicky Donor\")",
+   "artists": [
+    "Ayushmann Khurrana"
+   ],
+   "album": "Vicky Donor",
+   "length": "4:00",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02e079fcf5db0805b346a18e9b",
+   "preview": "",
+   "youtube": "2kgEc6oH9J0"
+  },
+  "7IEww1rwWe1scos6rarOYh": {
+   "title": "Awari",
+   "artists": [
+    "Adnan Dhool",
+    "Momina Mustehsan",
+    "Rabi Ahmed"
+   ],
+   "album": "Ek Villain",
+   "length": "5:20",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a2ef89ae0f8d1848081c1449",
+   "preview": "https://p.scdn.co/mp3-preview/1b1a95e4353fa72e9f128013096e26b2d291c0ef.mp3",
+   "youtube": "dRhjpiF-FmI"
+  },
+  "3HiobOOpSpMsi95WBKPBYk": {
+   "title": "Hamari Adhuri Kahani (Title Track)",
+   "artists": [
+    "Jeet Gannguli",
+    "Arijit Singh",
+    "Rashmi Virag"
+   ],
+   "album": "Hamari Adhuri Kahani (Original Motion Picture Soundtrack)",
+   "length": "6:38",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02051fe40d22813af67a3391d7",
+   "preview": "https://p.scdn.co/mp3-preview/f45952a1fdd947b7a5caa44ab10ba7d612478413.mp3",
+   "youtube": "sVRwZEkXepg"
+  },
+  "4r8JqkhpTb5tzSKKHnVJIJ": {
+   "title": "Tujhe Bhula Diya",
+   "artists": [
+    "Vishal-Shekhar",
+    "Mohit Chauhan",
+    "Shekhar Ravjiani",
+    "Shruti Pathak"
+   ],
+   "album": "Anjaana Anjaani",
+   "length": "4:39",
+   "cover": "https://i.scdn.co/image/ab67616d00001e021da0a37c5bad81580d49ef05",
+   "preview": "https://p.scdn.co/mp3-preview/b563b5a5ae55db67d57004ac63651ebf8334cbcc.mp3",
+   "youtube": "SVWEx-_6pyA"
+  },
+  "6TFESXMfJJWwccviaxGAMa": {
+   "title": "Humsafar",
+   "artists": [
+    "Akhil Sachdeva",
+    "Mansheel Gujral"
+   ],
+   "album": "Badrinath Ki Dulhania",
+   "length": "4:28",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02fa3617fcd0dd0f23e7174219",
+   "preview": "https://p.scdn.co/mp3-preview/0043fdeb1402214789717e1059af5044073902a6.mp3",
+   "youtube": "ExnMEjhH3HE"
+  },
+  "3XQ15TDH5wMJMJr0X6u2Yc": {
+   "title": "Bol Do Na Zara (From \"Azhar\")",
+   "artists": [
+    "Armaan Malik"
+   ],
+   "album": "2016 Shining Star - Armaan Malik",
+   "length": "4:52",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f4e88554baba207fc6878ab5",
+   "preview": "https://p.scdn.co/mp3-preview/b6ac25635bdfe37330cc5717c53d64bdf69bd46f.mp3",
+   "youtube": "TkcM7UNJGOk"
+  },
+  "6U7K35NrdOzxUbh4nuuz7U": {
+   "title": "Duaa (From \"Shanghai\")",
+   "artists": [
+    "Nandini Srikar",
+    "Arijit Singh"
+   ],
+   "album": "Best Of Arijit Singh - Revisited",
+   "length": "4:20",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02e0129ac6975a3a8b658f708b",
+   "preview": "https://p.scdn.co/mp3-preview/83f3ea1e150bded795b04798d95a9a45d7837f4e.mp3",
+   "youtube": "Wy_uePSxO-A"
+  },
+  "4RCd3Gdtt3dNedof64hqRD": {
+   "title": "Phir Mohabbat (From \"Murder 2\")",
+   "artists": [
+    "Mohammed Irfan",
+    "Arijit Singh",
+    "Saim Bhat"
+   ],
+   "album": "Ultimate Love Songs - Arijit Singh",
+   "length": "5:29",
+   "cover": "https://i.scdn.co/image/ab67616d00001e021aa5adad8593923dcdf1a7d0",
+   "preview": "https://p.scdn.co/mp3-preview/0b5e73aafa22dde55d6268799e45499c66173f9e.mp3",
+   "youtube": "vfhxDfvnauo"
+  },
+  "2k7RoJQR0mi8WVWK0Och93": {
+   "title": "Roke Na Ruke Naina",
+   "artists": [
+    "Arijit Singh",
+    "Amaal Mallik",
+    "Kumaar"
+   ],
+   "album": "Badrinath Ki Dulhania",
+   "length": "4:38",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02fa3617fcd0dd0f23e7174219",
+   "preview": "https://p.scdn.co/mp3-preview/521a4828754754dd946be3acaf6e093d4f3c0c6d.mp3",
+   "youtube": "5TnHTrXsBOU"
+  },
+  "3MVPReTwLNOBFb6KjiIRNM": {
+   "title": "Kabhi Jo Baadal Barse",
+   "artists": [
+    "Arijit Singh",
+    "Shaarib Toshi",
+    "Turaz",
+    "Azeem Shirazi"
+   ],
+   "album": "Jackpot",
+   "length": "4:14",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0234bb47a8b7da4bcb773400a1",
+   "preview": "https://p.scdn.co/mp3-preview/c1097064b6a4632a4c8789a44e6b4331df747ede.mp3",
+   "youtube": "5s4fqJpXRvI"
+  },
+  "2iGnFW7m517taq3AJIE6DK": {
+   "title": "Milne Hai Mujhse Aayi",
+   "artists": [
+    "Arijit Singh",
+    "Jeet Gannguli",
+    "Irshad Kamil"
+   ],
+   "album": "Aashiqui 2",
+   "length": "4:55",
+   "cover": "https://i.scdn.co/image/ab67616d00001e026404721c1943d5069f0805f3",
+   "preview": "https://p.scdn.co/mp3-preview/f335ab6a065a21e1259f4472594b64bdc1a66798.mp3",
+   "youtube": "SPK9W-vcBqo"
+  },
+  "7jDKrOCSA26DfGy3ZAVVoI": {
+   "title": "Main Hoon Hero Tera (Armaan Malik Version)",
+   "artists": [
+    "Armaan Malik",
+    "Amaal Mallik",
+    "Kumaar"
+   ],
+   "album": "Hero",
+   "length": "4:44",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f4784b225409e357075ffa80",
+   "preview": "https://p.scdn.co/mp3-preview/296fa60b20418d281eb4520b611eb0d759a01869.mp3",
+   "youtube": "U_CMlWX0ksA"
+  },
+  "1ocYa8PoVd5e2vPn0xHJcA": {
+   "title": "Saiyaara",
+   "artists": [
+    "Sohail Sen",
+    "Mohit Chauhan",
+    "Tarannum Malik Jain",
+    "Kausar Munir"
+   ],
+   "album": "Ek Tha Tiger",
+   "length": "4:12",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02c52900b39ef7ae005e6ec58d",
+   "preview": "https://p.scdn.co/mp3-preview/5df40d2065899cafb0e202fc8e61880a8887236d.mp3",
+   "youtube": "8ZLFwzPPk7Q"
+  },
+  "0gPgdRfB4jdGrlyXS0Vx78": {
+   "title": "Khuda Jaane",
+   "artists": [
+    "Vishal-Shekhar",
+    "KK",
+    "Shilpa Rao",
+    "Anvita Dutt Guptan"
+   ],
+   "album": "Bachna Ae Haseeno",
+   "length": "5:33",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a08c7022ea424b2f048b46e9",
+   "preview": "https://p.scdn.co/mp3-preview/d15f45f62158ffd00f02d3bf4265f562f00eb3ce.mp3",
+   "youtube": "5e25BAAjoY4"
+  },
+  "7KzGAwJRYS9KLMuVnStqYN": {
+   "title": "Saajna",
+   "artists": [
+    "Falak Shabbir",
+    "Kumaar"
+   ],
+   "album": "I, Me Aur Main",
+   "length": "4:41",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0222e2fdf8f6aff29175132ffe",
+   "preview": "https://p.scdn.co/mp3-preview/ec17e400b5b59a6bcea7a65a4830d4694841c303.mp3",
+   "youtube": "5agwoDdsyO8"
+  },
+  "4iFPsNzNV7V9KJgcOX7TEO": {
+   "title": "Tu Jaane Na",
+   "artists": [
+    "Pritam",
+    "Atif Aslam"
+   ],
+   "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+   "length": "5:41",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02bc4fc3ff2602f93202fc4172",
+   "preview": "https://p.scdn.co/mp3-preview/02b55437729a6b30cfcc6c44bac735c4a3c7e2dd.mp3",
+   "youtube": "P8PWN1OmZOA"
+  },
+  "6udC4b4jOSnHb9ItnXgKLR": {
+   "title": "Saibo",
+   "artists": [
+    "Sachin-Jigar",
+    "Shreya Ghoshal",
+    "Tochi Raina"
+   ],
+   "album": "Shor in the City (Original Motion Picture Soundtrack)",
+   "length": "3:15",
+   "cover": "https://i.scdn.co/image/ab67616d00001e021aac2079e5047e1bfd1b59d9",
+   "preview": "",
+   "youtube": "mmLxP8v7kIM"
+  },
+  "75p6BrziB5urmwPCeXl3y7": {
+   "title": "Main Dhoondne Ko Zamaane Mein",
+   "artists": [
+    "Arijit Singh"
+   ],
+   "album": "Heartless",
+   "length": "4:22",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f7f3feb4c9ea40bae3888d2a",
+   "preview": "https://p.scdn.co/mp3-preview/a6066dc4230a8aebf8d3d7750480eb3f4cd41c90.mp3",
+   "youtube": "FIu4lel3S_o"
+  },
+  "10ds7gidDqEORLayc77ABS": {
+   "title": "Kadi Te Has Bol",
+   "artists": [
+    "Atif Aslam",
+    "Velo Sound Station"
+   ],
+   "album": "Velo Sound Station EP 1",
+   "length": "4:29",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02b1e9779f5ad3a59f60748e2f",
+   "preview": "https://p.scdn.co/mp3-preview/0722773cd980fce2e9c5596375f7e5eff370bb11.mp3",
+   "youtube": ""
+  },
+  "6ABHr8kYCws5z6gC9Lwith": {
+   "title": "Baarish",
+   "artists": [
+    "Mohammed Irfan",
+    "Gajendra Verma",
+    "Mithoon"
+   ],
+   "album": "Yaariyan",
+   "length": "6:14",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a51f57ce4e92c152479caab7",
+   "preview": "https://p.scdn.co/mp3-preview/2d91684282b92b52df705b0a74af9cf8692265ac.mp3",
+   "youtube": "Wvkdopf7R9U"
+  },
+  "3ECmV07yH51O27hBi05Pjy": {
+   "title": "Yahi Hota Pyaar",
+   "artists": [
+    "Himesh Reshammiya",
+    "Sunidhi Chauhan",
+    "Javed Akhtar"
+   ],
+   "album": "Namastey London (Original Motion Picture Soundtrack)",
+   "length": "6:23",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a32ab5e4ce86d123fd62f36f",
+   "preview": "",
+   "youtube": "gersoTB2fCU"
+  },
+  "2tbdNon1QgHoH0Y0HAxuna": {
+   "title": "Ikk Kudi",
+   "artists": [
+    "Amit Trivedi",
+    "Shahid Mallya"
+   ],
+   "album": "Udta Punjab (Original Motion Picture Soundtrack)",
+   "length": "4:02",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02ae6d60a0e2e11cf61fa5aa57",
+   "preview": "https://p.scdn.co/mp3-preview/3afb3253f9118a24c585f2ff409a6fd3226b808d.mp3",
+   "youtube": "9Dl3uyPUw4s"
+  },
+  "1bTmG9Oir37ggslW0sl4c6": {
+   "title": "GAME OVER",
+   "artists": [
+    "PlayaPhonk"
+   ],
+   "album": "GAME OVER",
+   "length": "2:20",
+   "cover": "https://i.scdn.co/image/ab67616d00001e025dd229f6167a68787d6e7458",
+   "preview": "https://p.scdn.co/mp3-preview/754116b8ed7b93f23757aec1dbfba18a6602c0e8.mp3",
+   "youtube": "xEldLhbUVjA"
+  },
+  "5WC9V74xbm8azjRTi9NITT": {
+   "title": "Дихотомия, Ч. 1",
+   "artists": [
+    "EGOR MUF",
+    "Shimmi"
+   ],
+   "album": "The Scary Meaning of Devil Facezzz",
+   "length": "1:58",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0288ad8416141613d846f65fd3",
+   "preview": "https://p.scdn.co/mp3-preview/ba911f3df60ac15e212cb4030d58e4a08229030c.mp3",
+   "youtube": "0NKwv3FbBCM"
+  },
+  "3NLuRwdC33GHNouWUa0CUT": {
+   "title": "YKWIM? {slow//reverb}",
+   "artists": [
+    "Ryan Celsius Sounds",
+    "slow//reverb"
+   ],
+   "album": "YKWIM? {slow//reverb}",
+   "length": "3:52",
+   "cover": "https://i.scdn.co/image/ab67616d00001e020a228024c2551f7ea07d879c",
+   "preview": "https://p.scdn.co/mp3-preview/8a0ccb473df63289bc44b732818eef268aa476ed.mp3",
+   "youtube": "A1jdPMTPaEg"
+  },
+  "4GNzbPObplBCrKJC8HhtoU": {
+   "title": "Sponge808",
+   "artists": [
+    "CLXUS.MVNN"
+   ],
+   "album": "Sponge808",
+   "length": "2:21",
+   "cover": "https://i.scdn.co/image/ab67616d00001e024e991c422fc87e37b37c7bdb",
+   "preview": "https://p.scdn.co/mp3-preview/649df45a0055d6ec748cef4164619d65765e3a55.mp3",
+   "youtube": "QTLOkm9H-OQ"
+  },
+  "10II1rvNjfCQkksb7SfvMb": {
+   "title": "From Tha Back Miss The Rage - Interlude",
+   "artists": [
+    "framed"
+   ],
+   "album": "From Tha Back Miss The Rage (Interlude)",
+   "length": "1:30",
+   "cover": "https://i.scdn.co/image/ab67616d00001e020569ac93145d3144ea4c6806",
+   "preview": "",
+   "youtube": "AI0lNAACS4w"
+  },
+  "3s84oBK0rSjmuqLWonFLUn": {
+   "title": "What the Fuck",
+   "artists": [
+    "RHODAMINE"
+   ],
+   "album": "Hatred",
+   "length": "1:34",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0286cdabdfb8806e099a3cef61",
+   "preview": "https://p.scdn.co/mp3-preview/ddcd44a3043b1367d2a6a61582f8cc6a15c2cead.mp3",
+   "youtube": ""
+  },
+  "7vlp8Bdy7VkhtCLBBz4srm": {
+   "title": "Burnin' Tires",
+   "artists": [
+    "Undagroundmane"
+   ],
+   "album": "Burnin' Tires",
+   "length": "2:00",
+   "cover": "https://i.scdn.co/image/ab67616d00001e023438f08d4d273a63d74d9217",
+   "preview": "https://p.scdn.co/mp3-preview/8ff622a0a0eb67a5db3956fee1106dc3a332b71f.mp3",
+   "youtube": "2E986GysnWc"
+  },
+  "5mnpMkzp3Z2RCCbwIEZCbv": {
+   "title": "Phonky Town",
+   "artists": [
+    "PlayaPhonk"
+   ],
+   "album": "Phonky Town",
+   "length": "2:21",
+   "cover": "https://i.scdn.co/image/ab67616d00001e028e41e9fc097615819c40c190",
+   "preview": "https://p.scdn.co/mp3-preview/1c21ea017d7a63ec33b906ec04a20760a3956fd0.mp3",
+   "youtube": "8A6EkFHZVV0"
+  },
+  "3xLMFWoTmUzkaIEbnxKEpm": {
+   "title": "In a Hood Near You",
+   "artists": [
+    "IGARASHI KANTA"
+   ],
+   "album": "In a Hood Near You",
+   "length": "1:40",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02364d29f8ef778ffa6bf2117b",
+   "preview": "",
+   "youtube": "pe-dlB_F5TI"
+  },
+  "6LHhaWs0HzuPhflDWiVtp1": {
+   "title": "I duckinf hatw you",
+   "artists": [
+    "Ghostemane",
+    "Parv0"
+   ],
+   "album": "HUMAN ERR0R",
+   "length": "1:57",
+   "cover": "https://i.scdn.co/image/ab67616d00001e025abcea911bfb4b25200f770f",
+   "preview": "https://p.scdn.co/mp3-preview/1f626a91730f945f21472a907346364ff952d22b.mp3",
+   "youtube": "QAQnwG8Uefw"
+  },
+  "34lfu3S4fIcKZRNXzbdbo7": {
+   "title": "Live Another Day",
+   "artists": [
+    "Kordhell"
+   ],
+   "album": "Phonkageddon",
+   "length": "2:13",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02cc319cc65277ea17783dca6b",
+   "preview": "https://p.scdn.co/mp3-preview/ecf2cc576b9f49bc75922265e9630584688dba2e.mp3",
+   "youtube": "j9SOauBSt9Q"
+  },
+  "7pjCu468Y6nvoPSe9GTn21": {
+   "title": "Drowning",
+   "artists": [
+    "tapzen"
+   ],
+   "album": "Drowning",
+   "length": "2:57",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a7bee08af8aa83a7c80bdd07",
+   "preview": "",
+   "youtube": ""
+  },
+  "6qZjcaPcEs7AhqpP1xSEIK": {
+   "title": "OLD GENESIS",
+   "artists": [
+    "PHONK WALKER",
+    "Kingpin Skinny Pimp"
+   ],
+   "album": "OLD GENESIS",
+   "length": "2:22",
+   "cover": "https://i.scdn.co/image/ab67616d00001e026617f62962408e823578c596",
+   "preview": "https://p.scdn.co/mp3-preview/27b59a7db28a306e6354ea38b74e13d21dac51ea.mp3",
+   "youtube": "GSvWqmhg_rg"
+  },
+  "5wey8irPoJiNqpYViPvxvC": {
+   "title": "IMMORTAL",
+   "artists": [
+    "PlayaPhonk"
+   ],
+   "album": "IMMORTAL",
+   "length": "2:15",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f165d606991b12c67dd6f83e",
+   "preview": "",
+   "youtube": "5BG6o53cJj0"
+  },
+  "0SzDVyiiUDpuhzrphnoejr": {
+   "title": "North Memphis",
+   "artists": [
+    "Pharmacist"
+   ],
+   "album": "North Memphis",
+   "length": "2:15",
+   "cover": "https://i.scdn.co/image/ab67616d00001e029bff2e22af79eb21e0a1775b",
+   "preview": "https://p.scdn.co/mp3-preview/0dc320127a420996cdca8fe14103c928043711be.mp3",
+   "youtube": ""
+  },
+  "6eHKoMFFoMJ4cWwPscl382": {
+   "title": "Икры и Сала",
+   "artists": [
+    "ДЕТИ RAVE"
+   ],
+   "album": "Икры и Сала",
+   "length": "2:23",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02eee0be346fa6981c7db0f293",
+   "preview": "",
+   "youtube": "aAQWJKQ8Lzo"
+  },
+  "1Vv93qCC50ckZdeXh7Etln": {
+   "title": "Zoom!",
+   "artists": [
+    "1nonly"
+   ],
+   "album": "Zoom!",
+   "length": "2:07",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0266e4423d8cc342c9e80c76e2",
+   "preview": "https://p.scdn.co/mp3-preview/e782bf6b474bd55b1acefd51cf1f7d72e32adeef.mp3",
+   "youtube": "wg2VpyKnUh0"
+  },
+  "7H3bV5VsjmGfXdZHRqxH89": {
+   "title": "999",
+   "artists": [
+    "PlayaPhonk"
+   ],
+   "album": "999",
+   "length": "1:52",
+   "cover": "https://i.scdn.co/image/ab67616d00001e027d2e369ec2e5bab1f7812f4c",
+   "preview": "",
+   "youtube": "tlB-VC9iqa8"
+  },
+  "6hRvewF5MRAsqqxnNs3z2b": {
+   "title": "SUICIDE YEAR",
+   "artists": [
+    "WEEDMANE",
+    "Suicideyear"
+   ],
+   "album": "SUICIDE YEAR",
+   "length": "1:31",
+   "cover": "https://i.scdn.co/image/ab67616d00001e024b3656b847d344d9ad53be34",
+   "preview": "https://p.scdn.co/mp3-preview/5b7183d0447203eb6a80989dac9712be5111b334.mp3",
+   "youtube": "CSIqpimTMcE"
+  },
+  "7fm5r6dD04emTplbHD5wDP": {
+   "title": "BUSTER",
+   "artists": [
+    "$atori Zoom"
+   ],
+   "album": "BUSTER",
+   "length": "2:21",
+   "cover": "https://i.scdn.co/image/ab67616d00001e028072ab76f6817da5800c9037",
+   "preview": "https://p.scdn.co/mp3-preview/197ae7ff0d197258cac94d51434309390e72f48a.mp3",
+   "youtube": "4RY3q8vyU4w"
+  },
+  "658QJ4p8WcbT3O7iWLpO1D": {
+   "title": "Scary Garry",
+   "artists": [
+    "Kaito Shoma",
+    "DJ Paul",
+    "Kingpin Skinny Pimp"
+   ],
+   "album": "Scary Garry",
+   "length": "1:39",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f924c4de36aee6e4d3b35c5f",
+   "preview": "https://p.scdn.co/mp3-preview/9e0d3a582cec1a251e7315edcb751c2591aeb174.mp3",
+   "youtube": "RsU5i0YFAcY"
+  },
+  "1nB6VmrPybx4xwkL80OqdA": {
+   "title": "Nihil",
+   "artists": [
+    "Ghostemane"
+   ],
+   "album": "N / O / I / S / E",
+   "length": "2:27",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02b5ea1cb4ed9ef489db89597f",
+   "preview": "https://p.scdn.co/mp3-preview/686e3a86f409f4d2804c98be12de0adae0d19a9d.mp3",
+   "youtube": "9FltPGypAdM"
+  },
+  "6qwEeAl6Cl32odNr2GIMjm": {
+   "title": "EXORCIST",
+   "artists": [
+    "KXLLSWXTCH"
+   ],
+   "album": "KILL!",
+   "length": "1:34",
+   "cover": "https://i.scdn.co/image/ab67616d00001e029f37677cde6936ed1e7768c2",
+   "preview": "https://p.scdn.co/mp3-preview/4cee3a4c2e0bebf21d4c1cd2f2496abcbf928808.mp3",
+   "youtube": "JDQMI-MQjTs"
+  },
+  "47enw9R1hdkfuxeSjoDQ0N": {
+   "title": "Paparazzi",
+   "artists": [
+    "Kim Dracula"
+   ],
+   "album": "Paparazzi",
+   "length": "3:12",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02905022fafc06817b775f1a0f",
+   "preview": "https://p.scdn.co/mp3-preview/0fcb33cf0875983fc8ce2497ffdd2ad6c8fd0588.mp3",
+   "youtube": "QZlvQC3ZUN8"
+  },
+  "7I4ibsZgwuf46g0xHuTC8s": {
+   "title": "HDMI",
+   "artists": [
+    "BONES"
+   ],
+   "album": "Rotten",
+   "length": "2:19",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f7d60ae94e7b907a8a9ca3f3",
+   "preview": "https://p.scdn.co/mp3-preview/2a37182f00824a99764f814e5e58f4e711978816.mp3",
+   "youtube": "0kla2FEgeME"
+  },
+  "4h3KlpOEXS6FxIpab6EKlf": {
+   "title": "INCOMING",
+   "artists": [
+    "MC ORSEN"
+   ],
+   "album": "INCOMING",
+   "length": "2:20",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0211cc81d78e74834d4dfae041",
+   "preview": "https://p.scdn.co/mp3-preview/9f3b983c95bd29e35c4efaeae0e95dcbd19d5e81.mp3",
+   "youtube": "kCWw3qLEEps"
+  },
+  "3HsFSrIsbO54TFDfG66pZm": {
+   "title": "By the Sword",
+   "artists": [
+    "iamjakehill"
+   ],
+   "album": "By the Sword",
+   "length": "2:05",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02eb56c0084b9afa9432ba87eb",
+   "preview": "https://p.scdn.co/mp3-preview/39dcac9d178221c280147fc165d3b86dd51aa87f.mp3",
+   "youtube": "wPQ_B2TbDDQ"
+  },
+  "2ggqfj97qyiORmXoVFzP5j": {
+   "title": "Andromeda",
+   "artists": [
+    "Ghostemane"
+   ],
+   "album": "Plagues",
+   "length": "2:01",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02e3601da7362f23393ee64c25",
+   "preview": "https://p.scdn.co/mp3-preview/57705fedc833506818070fbb1f19d2b28c496b96.mp3",
+   "youtube": "TJd3jEoP8yI"
+  },
+  "08TvXzt1TIVVQyIoQphndN": {
+   "title": "Oxygen",
+   "artists": [
+    "BONES"
+   ],
+   "album": "NoRedeemingQualities",
+   "length": "2:22",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02022dd20b7bedb26a367a87a6",
+   "preview": "https://p.scdn.co/mp3-preview/f03d7e6c5dae3014794aef1910c048cad776b31e.mp3",
+   "youtube": "B_Hi_PqEXm0"
+  },
+  "2Vc6NJ9PW9gD9q343XFRKx": {
+   "title": "Mercury: Retrograde",
+   "artists": [
+    "Ghostemane"
+   ],
+   "album": "Hexada",
+   "length": "2:04",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0247fa4895a04fbb517fd42070",
+   "preview": "",
+   "youtube": "4wvTEbsEOws"
+  },
+  "0fCQRUbk8LIQTdQYGNtGyv": {
+   "title": "Tere Liye",
+   "artists": [
+    "Sachin Gupta",
+    "Atif Aslam",
+    "Shreya Ghoshal",
+    "Sameer Anjaan"
+   ],
+   "album": "Prince (Original Motion Picture Soundtrack)",
+   "length": "4:39",
+   "cover": "https://i.scdn.co/image/ab67616d00001e020bce8dd9fa0bf960c168a0b3",
+   "preview": "https://p.scdn.co/mp3-preview/b4d50359b957908bdd5e1d2253fe1391cfae866e.mp3",
+   "youtube": "5U5Ru0nTiUM"
+  },
+  "7LGgRybx6vnACSRnYcGmMl": {
+   "title": "Judai",
+   "artists": [
+    "Pritam",
+    "Kamran Ahmed"
+   ],
+   "album": "Jannat (Original Motion Picture Soundtrack)",
+   "length": "5:02",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02727d531901c07a499498c544",
+   "preview": "https://p.scdn.co/mp3-preview/2c71c1623ef26bd801c1f497bf290ff1172de36c.mp3",
+   "youtube": "mG_bs463P8g"
+  },
+  "4vgCpNUUcpEIBifidhQOnR": {
+   "title": "Haan Tu Hain",
+   "artists": [
+    "Pritam",
+    "KK",
+    "Sayeed Quadri"
+   ],
+   "album": "Jannat (Original Motion Picture Soundtrack)",
+   "length": "5:24",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02727d531901c07a499498c544",
+   "preview": "https://p.scdn.co/mp3-preview/b13f77b0d8becac81ca83660a10eb258f3510a1c.mp3",
+   "youtube": "1kcCk4YRJdo"
+  },
+  "1SdMHj6tJp2YZ5INflJR1T": {
+   "title": "Aye Khuda",
+   "artists": [
+    "Kshitij Tarey",
+    "Saim Bhat",
+    "Mithoon"
+   ],
+   "album": "Murder 2",
+   "length": "6:50",
+   "cover": "https://i.scdn.co/image/ab67616d00001e022432edc97b465e6db54d356b",
+   "preview": "https://p.scdn.co/mp3-preview/afb83ff67931cdfeef4c28d53664e93eb4fc7ddc.mp3",
+   "youtube": "sqkX-SBixss"
+  },
+  "3beYHVCFKzbdNjJqjKeYpM": {
+   "title": "Teri Jhuki Nazar",
+   "artists": [
+    "Pritam",
+    "Shafqat Amanat Ali",
+    "Sayeed Quadri"
+   ],
+   "album": "Murder 3 (Original Motion Picture Soundtrack)",
+   "length": "4:39",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02947e9127982f21bf5504e1f8",
+   "preview": "https://p.scdn.co/mp3-preview/e0d8c727c8749d965d0f538fca9542fad0cfcedf.mp3",
+   "youtube": "BoySkwX90mM"
+  },
+  "0d1JQdBaeetUo8xAiKCT3C": {
+   "title": "Tera Deedar Hua",
+   "artists": [
+    "Pritam",
+    "Anupam Amod",
+    "Rahat Fateh Ali Khan"
+   ],
+   "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+   "length": "5:47",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0271da5e89467bd75d2ed9f1fa",
+   "preview": "https://p.scdn.co/mp3-preview/e09fe5f4ecf0a0569b5fa5d5153a6ca50c33980e.mp3",
+   "youtube": "sJ93P9YMnro"
+  },
+  "18YHbIhrleUkKKj2DvEp79": {
+   "title": "Zara Sa",
+   "artists": [
+    "Pritam",
+    "KK",
+    "Sayeed Quadri"
+   ],
+   "album": "Jannat (Original Motion Picture Soundtrack)",
+   "length": "5:03",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02727d531901c07a499498c544",
+   "preview": "https://p.scdn.co/mp3-preview/5ef2169ce2d7cbcffd7fae544422f206b991c142.mp3",
+   "youtube": "IN7E5WL29SE"
+  },
+  "5oYRr51VatOtkFeEOursuZ": {
+   "title": "O Sanam",
+   "artists": [
+    "Lucky Ali"
+   ],
+   "album": "Sunoh",
+   "length": "3:43",
+   "cover": "https://i.scdn.co/image/ab67616d00001e027c8248da2e4e0104e4bfdea0",
+   "preview": "https://p.scdn.co/mp3-preview/55adf028ea93e4a592cb057d5b4a3a296f74ad8e.mp3",
+   "youtube": "wR3r0NX1PJE"
+  },
+  "2zT6KfK583MkcLIHLBO8De": {
+   "title": "Dil De Diya Hai",
+   "artists": [
+    "Anand Raj Anand",
+    "Sameer Anjaan"
+   ],
+   "album": "Masti",
+   "length": "6:06",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02e1912c2c536132d7ab4eb2be",
+   "preview": "https://p.scdn.co/mp3-preview/f871682f9e6f505b7d2756ffa8748049b4ae610b.mp3",
+   "youtube": "-pcdVkpsb9c"
+  },
+  "4AxDYrqkPUftbqS63Q0qWh": {
+   "title": "Tera Chehra Kitna Suhana Lagta Hai",
+   "artists": [
+    "Jagjit Singh"
+   ],
+   "album": "Unique",
+   "length": "4:42",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0256e2b14790d72609cebb08be",
+   "preview": "https://p.scdn.co/mp3-preview/68fb499dfc4a9cda486873cb35d25acb1ddc2f4d.mp3",
+   "youtube": "qeJ7W1U-nCY"
+  },
+  "4mBmsPcPa1Eu4LDTHq55Ab": {
+   "title": "Hothon Se Chhu Lo Tum - From \"Prem Geet\"",
+   "artists": [
+    "Jagjit Singh"
+   ],
+   "album": "Dard-E-Jigar",
+   "length": "4:51",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02b5eba194cd2f743be9a0f87b",
+   "preview": "https://p.scdn.co/mp3-preview/b17e888a769c6e3f7e83ba08b8b4f59f2ca51dff.mp3",
+   "youtube": "QMXENLV7hSo"
+  },
+  "6815JZ7XTMyTDIP6DwlAKF": {
+   "title": "Maula",
+   "artists": [
+    "Ali Azmat"
+   ],
+   "album": "Jism 2",
+   "length": "5:08",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f1a179a1c209d1d68523097d",
+   "preview": "https://p.scdn.co/mp3-preview/ac3f64756bd9fdf85df5c0c475d7ea3351cebff4.mp3",
+   "youtube": "yqiNOCfn-wU"
+  },
+  "6GQK4G5o60E8YA18DGpAzv": {
+   "title": "Hale Dil",
+   "artists": [
+    "Harshit Saxena",
+    "Sayeed Quadri"
+   ],
+   "album": "Murder 2",
+   "length": "5:46",
+   "cover": "https://i.scdn.co/image/ab67616d00001e022432edc97b465e6db54d356b",
+   "preview": "https://p.scdn.co/mp3-preview/d08e9f95ca889b53b50fc0407ca30b1362f3aa55.mp3",
+   "youtube": "BLNHOgy_HCI"
+  },
+  "4y5mqhrI0tdYI4M3EFluxP": {
+   "title": "Ab Mujhe Raat Din",
+   "artists": [
+    "Sonu Nigam"
+   ],
+   "album": "Deewana",
+   "length": "6:25",
+   "cover": "https://i.scdn.co/image/ab67616d00001e028d071fec739d2355e95f9dbf",
+   "preview": "https://p.scdn.co/mp3-preview/0d77c59de8176659b35e2d8e1532181f0d8a7bec.mp3",
+   "youtube": "TbnbVaAS2c4"
+  },
+  "4IGfpRPTnhzZyL74Ilubrb": {
+   "title": "Tu Hi Meri Shab Hai",
+   "artists": [
+    "KK"
+   ],
+   "album": "Gangster",
+   "length": "6:27",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02710ddbd88aec572e94428058",
+   "preview": "",
+   "youtube": "mWBvudKcByg"
+  },
+  "0gWDDSHXescfwtvkx6pYJQ": {
+   "title": "In Ankhon Ki Masti",
+   "artists": [
+    "Asha Bhosle"
+   ],
+   "album": "Umrao Jaan",
+   "length": "5:43",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0286d529c730fd8d79c20df6f6",
+   "preview": "https://p.scdn.co/mp3-preview/986f9c839b51ccdd03c7795039b84896fcb89c20.mp3",
+   "youtube": "yjYE41bYnUM"
+  },
+  "1afITFFlf2Sg7JVhND5RZK": {
+   "title": "Mere Haath Mein Tera Haath Hai",
+   "artists": [
+    "Nusrat Fateh Ali Khan"
+   ],
+   "album": "Sangam And Salaalm",
+   "length": "5:48",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a305b64011b7c9ec5c17f354",
+   "preview": "https://p.scdn.co/mp3-preview/259fb9d370ee61ad2a0c2ac4115314c79c7eabc5.mp3",
+   "youtube": "UI0HM6r6A3k"
+  },
+  "6LpswW9691XT9OjVSvDU6G": {
+   "title": "Aaj Bhi",
+   "artists": [
+    "Vishal Mishra"
+   ],
+   "album": "Aaj Bhi",
+   "length": "4:01",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02072eb50e71dc4c4a04ad727c",
+   "preview": "https://p.scdn.co/mp3-preview/157d9f72cc64f40ae24d454b3f3ecee403172058.mp3",
+   "youtube": "flTgZ0fcYtQ"
+  },
+  "2jRmKc69qzGKzGU9SdH5u7": {
+   "title": "el Diablo",
+   "artists": [
+    "mgk"
+   ],
+   "album": "Hotel Diablo",
+   "length": "2:26",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02cfc4b1939aba562fc97159c5",
+   "preview": "https://p.scdn.co/mp3-preview/03536721b1d6cf7ce86f8e8e90495809d3369c32.mp3",
+   "youtube": "wz1PtBEUxPQ"
+  },
+  "0hsl5A7PsMB5i4alm7ozIu": {
+   "title": "My Last Words",
+   "artists": [
+    "Dax"
+   ],
+   "album": "My Last Words",
+   "length": "2:52",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02313cb3b204e2e85b40679302",
+   "preview": "",
+   "youtube": "K90UEaXNXB4"
+  },
+  "0nhVrTiCGiGRCoZOJiWzm1": {
+   "title": "Danger (with Migos & Marshmello)",
+   "artists": [
+    "Migos",
+    "Marshmello"
+   ],
+   "album": "Danger (with Migos & Marshmello) [From Bright: The Album]",
+   "length": "3:34",
+   "cover": "https://i.scdn.co/image/ab67616d00001e024e6c9afd981f4615718507a5",
+   "preview": "https://p.scdn.co/mp3-preview/9dede7fbf3c0bb1f6c80181b04107b6ff178efb5.mp3",
+   "youtube": "0h4tYf_MgJs"
+  },
+  "63h44N1oLElnzut7RxZt6Z": {
+   "title": "why are you here",
+   "artists": [
+    "mgk"
+   ],
+   "album": "why are you here",
+   "length": "2:55",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a70af97357ff1910173cc084",
+   "preview": "https://p.scdn.co/mp3-preview/5a4d7685b77e0155d3f48f176b913d130fec7f17.mp3",
+   "youtube": "vL41VpNAv6I"
+  },
+  "1Kp6WFxRzc0sRBmGSgIYat": {
+   "title": "Gang Related",
+   "artists": [
+    "Logic"
+   ],
+   "album": "Under Pressure (Deluxe)",
+   "length": "2:47",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02a4c35326f6fe6676c10e31ac",
+   "preview": "https://p.scdn.co/mp3-preview/68e5ec12e6d39a9db7d6876aad6f99198cb8d72a.mp3",
+   "youtube": "3pL8wfr4p5k"
+  },
+  "0BSjMgK9Z1d30F5mUc3nET": {
+   "title": "Lotto",
+   "artists": [
+    "Joyner Lucas"
+   ],
+   "album": "Lotto",
+   "length": "3:50",
+   "cover": "https://i.scdn.co/image/ab67616d00001e021d839bdbb811f8e4113c654d",
+   "preview": "https://p.scdn.co/mp3-preview/049faa3c92f6c3efbc25f9191b4d00e67c814448.mp3",
+   "youtube": "c4jBlM52obk"
+  },
+  "5dqrgmHHBuUzwYKBXJuIm0": {
+   "title": "Like I Ain't",
+   "artists": [
+    "Tech N9ne"
+   ],
+   "album": "N9NA",
+   "length": "3:42",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0269ca801157537b266dc93873",
+   "preview": "https://p.scdn.co/mp3-preview/d2e10c24c2eb9ad0140319454e5bc37398b17573.mp3",
+   "youtube": "ehLaQXsYe9Q"
+  },
+  "18czZN7uruOjftj71Kt8oj": {
+   "title": "PAID MY DUES",
+   "artists": [
+    "NF"
+   ],
+   "album": "PAID MY DUES",
+   "length": "3:31",
+   "cover": "https://i.scdn.co/image/ab67616d00001e027ce4ae27fdfb7809d9e2b3b4",
+   "preview": "https://p.scdn.co/mp3-preview/69811a8b2c28766ca4b9efaf570aef1318d274bf.mp3",
+   "youtube": "a-bkgOfJAFI"
+  },
+  "6TkwBmyNs21ihKTi8Bp0eo": {
+   "title": "High Today (feat. Logic)",
+   "artists": [
+    "Wiz Khalifa",
+    "Logic"
+   ],
+   "album": "The Saga of Wiz Khalifa",
+   "length": "3:19",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0213cdb94ae3df6892fa914d26",
+   "preview": "https://p.scdn.co/mp3-preview/4c348b10877d810499909cb73b2a14a72c91a02d.mp3",
+   "youtube": "AELqUs3b9Sw"
+  },
+  "0WLhJ2NBuZHuoHY8pLVHJ0": {
+   "title": "Contact (feat. Tyga)",
+   "artists": [
+    "Wiz Khalifa",
+    "Tyga"
+   ],
+   "album": "Contact (feat. Tyga)",
+   "length": "2:35",
+   "cover": "https://i.scdn.co/image/ab67616d00001e029162ac088fbb9606295cd6db",
+   "preview": "https://p.scdn.co/mp3-preview/4c1e747db720cca9f3a5e2b129072fb23f10d18d.mp3",
+   "youtube": "0aQ5nwYtU0o"
+  },
+  "2QbGvQssb0VLLS4x5NOmyJ": {
+   "title": "RICKY",
+   "artists": [
+    "Denzel Curry"
+   ],
+   "album": "ZUU",
+   "length": "2:27",
+   "cover": "https://i.scdn.co/image/ab67616d00001e025d46e4578c8e1adad9206480",
+   "preview": "https://p.scdn.co/mp3-preview/e35df59ed37ecc15795ac584548feb75df3b360c.mp3",
+   "youtube": "tT6yOIXfxVI"
+  },
+  "1nMYtxDrONcoGnKRvxTwPv": {
+   "title": "i miss the old u",
+   "artists": [
+    "blackbear"
+   ],
+   "album": "digital druglord",
+   "length": "3:31",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0218e8b6e355542ddf38562055",
+   "preview": "",
+   "youtube": "UOTp_PXa8wg"
+  },
+  "6BaPKXyFeolh5X3oqZGs48": {
+   "title": "Homies",
+   "artists": [
+    "Token"
+   ],
+   "album": "SCOOB! The Album",
+   "length": "3:13",
+   "cover": "https://i.scdn.co/image/ab67616d00001e027a188cdbfea6aa81de8bdce2",
+   "preview": "https://p.scdn.co/mp3-preview/d4479284b3dd428852812e1472a5a5b768e418c9.mp3",
+   "youtube": "IQYlsR_PoHQ"
+  },
+  "6gi6y1xwmVszDWkUqab1qw": {
+   "title": "OUT WEST (feat. Young Thug)",
+   "artists": [
+    "JACKBOYS",
+    "Travis Scott",
+    "Young Thug"
+   ],
+   "album": "JACKBOYS",
+   "length": "2:37",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02b920fc01c37be38130418a34",
+   "preview": "https://p.scdn.co/mp3-preview/f5bc85b0e034691728294176d5a1c41dcea9a6db.mp3",
+   "youtube": "ss5msvokUkY"
+  },
+  "2t8yVaLvJ0RenpXUIAC52d": {
+   "title": "a lot",
+   "artists": [
+    "21 Savage"
+   ],
+   "album": "i am > i was",
+   "length": "4:48",
+   "cover": "https://i.scdn.co/image/ab67616d00001e021afd2e526e3723dd4a9fb4c8",
+   "preview": "https://p.scdn.co/mp3-preview/38d20808b3775e512165d07f373845e9384f5e12.mp3",
+   "youtube": "VbrEsOLu75c"
+  },
+  "5de9Ho64dovuQI8Uhn5gPD": {
+   "title": "I Don't Wanna Do This Anymore",
+   "artists": [
+    "XXXTENTACION"
+   ],
+   "album": "Revenge",
+   "length": "1:27",
+   "cover": "https://i.scdn.co/image/ab67616d00001e025485ea186d6971e18fabcc2f",
+   "preview": "https://p.scdn.co/mp3-preview/dcf35a063fda888374d1c72a8999b06ce6557375.mp3",
+   "youtube": "mlrv8JXGbqA"
+  },
+  "4h5N4KyWZMtpeH9vhXSXjd": {
+   "title": "Life's A Mess (feat. Halsey)",
+   "artists": [
+    "Juice WRLD",
+    "Halsey"
+   ],
+   "album": "Legends Never Die",
+   "length": "3:22",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f09d6c6466f2c3cbc4271b28",
+   "preview": "",
+   "youtube": "7-Qtp5hszp0"
+  },
+  "43TP6JCWXgkc2D7Xjz5hBr": {
+   "title": "RAP DEVIL",
+   "artists": [
+    "mgk"
+   ],
+   "album": "BINGE",
+   "length": "4:41",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02ed882d7c9151009310f0613a",
+   "preview": "https://p.scdn.co/mp3-preview/2a4d4a5cf45da6f69ff92c177b34501462466727.mp3",
+   "youtube": "koUlVTyeQWc"
+  },
+  "7FIWs0pqAYbP91WWM0vlTQ": {
+   "title": "Godzilla (feat. Juice WRLD)",
+   "artists": [
+    "Eminem",
+    "Juice WRLD"
+   ],
+   "album": "Music To Be Murdered By",
+   "length": "3:30",
+   "cover": "https://i.scdn.co/image/ab67616d00001e022f44aec83b20e40f3baef73c",
+   "preview": "https://p.scdn.co/mp3-preview/b596cf19faa28707b68baf8fbb79c184a0b0e039.mp3",
+   "youtube": "nbqMIBYJlvk"
+  },
+  "6or1bKJiZ06IlK0vFvY75k": {
+   "title": "Rap God",
+   "artists": [
+    "Eminem"
+   ],
+   "album": "The Marshall Mathers LP2 (Deluxe)",
+   "length": "6:03",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02c6338d684995af10c2bf0533",
+   "preview": "https://p.scdn.co/mp3-preview/b16c7465d64cbd4ade2c5f41cab76c88e9e5e4ee.mp3",
+   "youtube": "XbGs_qK2PQA"
+  },
+  "7FjKU2mfpEpvKIbx8naZRk": {
+   "title": "Used to Be",
+   "artists": [
+    "AJ Mitchell"
+   ],
+   "album": "Used to Be",
+   "length": "2:54",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02b9f52b6c54792e308d6f0012",
+   "preview": "https://p.scdn.co/mp3-preview/4a7a9a4594d45fbfe40261b6a8bacb769154a7d6.mp3",
+   "youtube": "sYhz7_aeURc"
+  },
+  "0IGQvkMGwRuL0wWzVQw1Bc": {
+   "title": "Illuminati",
+   "artists": [
+    "Lil Pump",
+    "Anuel AA"
+   ],
+   "album": "Illuminati",
+   "length": "3:44",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0299d112886824390dd4d22488",
+   "preview": "https://p.scdn.co/mp3-preview/f8e7fdb2457ca11236924fc5a80b7f4b975a9a69.mp3",
+   "youtube": "ZX0R1tBTFDs"
+  },
+  "0Q0Hzu4ZVmcXw5BCKkygyF": {
+   "title": "Counter Strike",
+   "artists": [
+    "XS Project"
+   ],
+   "album": "Counter Strike",
+   "length": "3:28",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02d7a946615c69695f8bec191a",
+   "preview": "https://p.scdn.co/mp3-preview/3e62679644d16136ccd67a045944d9bd968159c8.mp3",
+   "youtube": "bqbiwy9F5Zk"
+  },
+  "6HZILIRieu8S0iqY8kIKhj": {
+   "title": "DNA.",
+   "artists": [
+    "Kendrick Lamar"
+   ],
+   "album": "DAMN.",
+   "length": "3:05",
+   "cover": "https://i.scdn.co/image/ab67616d00001e028b52c6b9bc4e43d873869699",
+   "preview": "https://p.scdn.co/mp3-preview/107655a6c41a8d0f62a53b5573e1d9288a498e68.mp3",
+   "youtube": "bttcPldtnCE"
+  },
+  "1EaKU4dMbesXXd3BrLCtYG": {
+   "title": "ELEMENT.",
+   "artists": [
+    "Kendrick Lamar"
+   ],
+   "album": "DAMN.",
+   "length": "3:28",
+   "cover": "https://i.scdn.co/image/ab67616d00001e028b52c6b9bc4e43d873869699",
+   "preview": "https://p.scdn.co/mp3-preview/41142ca36be9d859178e2b73906dd80f53d17dd6.mp3",
+   "youtube": "glaG64Ao7sM"
+  },
+  "4jaH6whRB6Zgy5EzvKN5ZL": {
+   "title": "LOCO",
+   "artists": [
+    "mgk"
+   ],
+   "album": "BINGE",
+   "length": "2:37",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02ed882d7c9151009310f0613a",
+   "preview": "https://p.scdn.co/mp3-preview/faec629406b8f4c535c1243a99e7719e41916dcb.mp3",
+   "youtube": "EeKTepEvkVc"
+  },
+  "0uFNdjWpogmaJYp2zlNJj5": {
+   "title": "Hollywood Whore",
+   "artists": [
+    "mgk"
+   ],
+   "album": "Hotel Diablo",
+   "length": "3:23",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02cfc4b1939aba562fc97159c5",
+   "preview": "https://p.scdn.co/mp3-preview/749044bc086467df77f42b6580ead33616a09c69.mp3",
+   "youtube": "YkGo6aK968A"
+  },
+  "30z4LVkScpeNhwHFIB8Ewa": {
+   "title": "I Love",
+   "artists": [
+    "Joyner Lucas"
+   ],
+   "album": "I Love",
+   "length": "3:30",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f1697cbc13fae0ffe432a9a9",
+   "preview": "https://p.scdn.co/mp3-preview/95dda9ffe460ac18fd8b7a28fe81fd6b3a35560b.mp3",
+   "youtube": "ZcN6UQDXFOo"
+  },
+  "63TyoT9Ee03rQxv8xmdJ2l": {
+   "title": "RAP DEVIL",
+   "artists": [
+    "mgk"
+   ],
+   "album": "RAP DEVIL",
+   "length": "4:41",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0254771b59a43ca797df692d5d",
+   "preview": "https://p.scdn.co/mp3-preview/d6ad8f8488f367e64203f4d62a8340b46f082e8d.mp3",
+   "youtube": "koUlVTyeQWc"
+  },
+  "2OKo7g3KfmCt3kyLvUAL0g": {
+   "title": "The Search",
+   "artists": [
+    "NF"
+   ],
+   "album": "The Search",
+   "length": "4:08",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02d30db7be0da60046d5f0d936",
+   "preview": "https://p.scdn.co/mp3-preview/c000440d4208ed69f0d8ba31f6fa469f13a90327.mp3",
+   "youtube": "Zh9p-6JfrSo"
+  },
+  "2X485T9Z5Ly0xyaghN73ed": {
+   "title": "Let It Happen",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Currents",
+   "length": "7:47",
+   "cover": "https://i.scdn.co/image/ab67616d00001e029e1cfc756886ac782e363d79",
+   "preview": "https://p.scdn.co/mp3-preview/2cfd4012a9ac9bac50a308cfc17b4173a7a84aae.mp3",
+   "youtube": "NMRhx71bGo4"
+  },
+  "0VjIjW4GlUZAMYd2vXMi3b": {
+   "title": "Blinding Lights",
+   "artists": [
+    "The Weeknd"
+   ],
+   "album": "After Hours",
+   "length": "3:20",
+   "cover": "https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36",
+   "preview": "https://p.scdn.co/mp3-preview/51c08d92815cce4ac2de94a7335a430b81234624.mp3",
+   "youtube": "fHI8X4OXluQ"
+  },
+  "5hM5arv9KDbCHS0k9uqwjr": {
+   "title": "Borderline",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "The Slow Rush",
+   "length": "3:57",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0258267bd34420a00d5cf83a49",
+   "preview": "https://p.scdn.co/mp3-preview/948e21c21e62456db455e20a10435dcdec03a469.mp3",
+   "youtube": "2g5xkLqIElU"
+  },
+  "3dhjNA0jGA8vHBQ1VdD6vV": {
+   "title": "I Feel It Coming",
+   "artists": [
+    "The Weeknd",
+    "Daft Punk"
+   ],
+   "album": "Starboy",
+   "length": "4:29",
+   "cover": "https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452",
+   "preview": "https://p.scdn.co/mp3-preview/9bc079936914a9af96a94b0158b095abf2452d05.mp3",
+   "youtube": "5v1TOFULOWA"
+  },
+  "6K4t31amVTZDgR3sKmwUJJ": {
+   "title": "The Less I Know The Better",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Currents",
+   "length": "3:36",
+   "cover": "https://i.scdn.co/image/ab67616d00001e029e1cfc756886ac782e363d79",
+   "preview": "https://p.scdn.co/mp3-preview/3ad63797e17bda6d46d081049c8c3710e3ab2797.mp3",
+   "youtube": "2SUwOgmvzK4"
+  },
+  "5QO79kh1waicV47BqGRL3g": {
+   "title": "Save Your Tears",
+   "artists": [
+    "The Weeknd"
+   ],
+   "album": "After Hours",
+   "length": "3:35",
+   "cover": "https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36",
+   "preview": "https://p.scdn.co/mp3-preview/4bb5ee4441a2342502372f80f78a92cf3fe22549.mp3",
+   "youtube": "u6lihZAcy4s"
+  },
+  "5JWPUEov2wlX7c0jhYZpeB": {
+   "title": "Lost In Yesterday",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "The Slow Rush",
+   "length": "4:09",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0258267bd34420a00d5cf83a49",
+   "preview": "https://p.scdn.co/mp3-preview/aabc6f3c79834d2887605c7fcb3fe2c2a42f1fe4.mp3",
+   "youtube": "utCjuKDXQsE"
+  },
+  "7MXVkk9YMctZqd1Srtv4MB": {
+   "title": "Starboy",
+   "artists": [
+    "The Weeknd",
+    "Daft Punk"
+   ],
+   "album": "Starboy",
+   "length": "3:50",
+   "cover": "https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452",
+   "preview": "https://p.scdn.co/mp3-preview/57c1238d183c40da3157c2892346f58445b1377c.mp3",
+   "youtube": "plnfIj7dkJE"
+  },
+  "52ojopYMUzeNcudsoz7O9D": {
+   "title": "New Person, Same Old Mistakes",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Currents",
+   "length": "6:03",
+   "cover": "https://i.scdn.co/image/ab67616d00001e029e1cfc756886ac782e363d79",
+   "preview": "https://p.scdn.co/mp3-preview/5a899c2e48f474ac5cc4cd4472596f328331170a.mp3",
+   "youtube": "_9bw_VtMUGA"
+  },
+  "7z7kvUQGwlC6iOl7vMuAr9": {
+   "title": "Dancing In The Flames",
+   "artists": [
+    "The Weeknd"
+   ],
+   "album": "Dancing In The Flames",
+   "length": "3:40",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f0e9b93cadbeb4d0227a59eb",
+   "preview": "https://p.scdn.co/mp3-preview/4bef2c96b5e7a47483c843e8ea8c04ff3ea065e1.mp3",
+   "youtube": "gu0_ixJMx5U"
+  },
+  "3LbZIhU0smEU5SUnxod4j4": {
+   "title": "Breathe Deeper",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "The Slow Rush",
+   "length": "6:12",
+   "cover": "https://i.scdn.co/image/ab67616d00001e0258267bd34420a00d5cf83a49",
+   "preview": "https://p.scdn.co/mp3-preview/4709b9909dce5a57379fb3ed4831b2a10c22ad1d.mp3",
+   "youtube": "gs-MtItyOFc"
+  },
+  "2p8IUWQDrpjuFltbdgLOag": {
+   "title": "After Hours",
+   "artists": [
+    "The Weeknd"
+   ],
+   "album": "After Hours",
+   "length": "6:01",
+   "cover": "https://i.scdn.co/image/ab67616d00001e028863bc11d2aa12b54f5aeb36",
+   "preview": "https://p.scdn.co/mp3-preview/2375bc6998d765b02b229ff44e5c3d7b75fff74a.mp3",
+   "youtube": "ygTZZpVkmKg"
+  },
+  "0LtOwyZoSNZKJWHqjzADpW": {
+   "title": "Feels Like We Only Go Backwards",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Lonerism",
+   "length": "3:12",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02370c12f82872c9cfaee80193",
+   "preview": "https://p.scdn.co/mp3-preview/ad5f51028ee8013a85ee6f9bad1b83615d25094b.mp3",
+   "youtube": "wycjnCCgUes"
+  },
+  "3KyKxJ4P3pVCgaZwaq2rUC": {
+   "title": "Gasoline",
+   "artists": [
+    "The Weeknd"
+   ],
+   "album": "Dawn FM",
+   "length": "3:32",
+   "cover": "https://i.scdn.co/image/ab67616d00001e024ab2520c2c77a1d66b9ee21d",
+   "preview": "https://p.scdn.co/mp3-preview/48e2e44cf1d1170978a23cf56659a03577cfeb90.mp3",
+   "youtube": "0T4UykXuJnI"
+  },
+  "5M4yti0QxgqJieUYaEXcpw": {
+   "title": "Eventually",
+   "artists": [
+    "Tame Impala"
+   ],
+   "album": "Currents",
+   "length": "5:18",
+   "cover": "https://i.scdn.co/image/ab67616d00001e029e1cfc756886ac782e363d79",
+   "preview": "https://p.scdn.co/mp3-preview/17c7520f657b355db0b66bdd0037f561887148ac.mp3",
+   "youtube": "GHe8kKO8uds"
+  },
+  "0sTBOp1hdayTjw6UOyPyi6": {
+   "title": "Open Hearts",
+   "artists": [
+    "The Weeknd"
+   ],
+   "album": "Hurry Up Tomorrow",
+   "length": "3:54",
+   "cover": "https://i.scdn.co/image/ab67616d00001e02de79f330bc297af3fae736da",
+   "preview": "https://p.scdn.co/mp3-preview/8b963c12f1db5565faa56a805f8f029965c07a2a.mp3",
+   "youtube": "ll6sBa3Dafs"
+  }
+ }
+}

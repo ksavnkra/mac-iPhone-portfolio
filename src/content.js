@@ -36,26 +36,9 @@ export const SITE = {
 
   contact: { email: '', github: '', linkedin: '' },
 
-  // youtube: the id in the video's address, youtube.com/watch?v=THIS_PART. spotify: link to the real playlist, or ''.
-  // These songs are stand-ins until the real playlists are added.
-  playlists: [
-    { name: '[Playlist 1]', spotify: '', tracks: [
-      { title: 'Heroes Tonight', artist: 'Janji, Johnning', album: 'NCS', length: '3:28', youtube: '3nQNiWdeH2Q' },
-      { title: 'Mortals', artist: 'Warriyo, Laura Brehm', album: 'NCS', length: '3:49', youtube: 'yJg-Y5byMMw' },
-      { title: 'Invincible', artist: 'DEAF KEV', album: 'NCS', length: '4:33', youtube: 'J2X5mJ3HDYE' },
-      { title: 'Symbolism', artist: 'Electro-Light', album: 'NCS', length: '4:51', youtube: '__CRWE-L45k' },
-      { title: 'Blank', artist: 'Disfigure', album: 'NCS', length: '3:29', youtube: 'p7ZsBPK656s' },
-    ] },
-    { name: '[Playlist 2]', spotify: '', tracks: [
-      { title: 'On & On', artist: 'Cartoon, Jéja, Daniel Levi', album: 'NCS', length: '3:27', youtube: 'K4DyBUG242c' },
-      { title: 'Sky High', artist: 'Elektronomia', album: 'NCS', length: '3:58', youtube: 'TW9d8vYrVFQ' },
-      { title: 'Feel Good', artist: 'Syn Cole', album: 'NCS', length: '3:02', youtube: 'q1ULJ92aldE' },
-    ] },
-    { name: '[Playlist 3]', spotify: '', tracks: [
-      { title: 'My Heart', artist: 'Different Heaven, EH!DE', album: 'NCS', length: '4:27', youtube: 'jK2aIUmmdP4' },
-      { title: 'Future', artist: 'JJD', album: 'NCS', length: '4:34', youtube: 'n1ddqXIbpa8' },
-    ] },
-  ],
+  // Spotify shows what is in spotify.json. After changing playlists on Spotify, copy them in again with
+  // npm run spotify -- https://open.spotify.com/user/q0oqu6cmwfm61m3ryo5knei93
+  // "while it compiles" exists only there, made by hand.
 
   // Cave HD in Finder. The way in: its hint names Alfred, and Alfred's messages point to receipt.txt in the Trash.
   // The password is the only thing on that receipt he bought one of. A joke, not security: anyone can read this file.

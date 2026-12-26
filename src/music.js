@@ -1,19 +1,26 @@
 import { useMemo } from 'react';
-import { SITE } from './content.js';
 import { useLive } from './desktop.js';
 import { appIcon } from './icons.jsx';
+import spotify from './spotify.json';
 
 /* Spotify only gives full songs to visitors who log in with Premium, so the sound
-   comes from YouTube's official player, which needs no login. */
+   comes from YouTube's official player, which needs no login. A song without a
+   YouTube id plays Spotify's own 30-second preview instead. */
 
-export const tracks = SITE.playlists.flatMap((p) => p.tracks);
-const groupBy = (key, kind) => [...new Set(tracks.flatMap(key))].map((name) => ({ name, kind, sub: kind, tracks: tracks.filter((t) => key(t).includes(name)) }));
+const songs = Object.fromEntries(Object.entries(spotify.songs).map(([id, s]) => [id, { id, ...s, artist: s.artists.join(', ') }]));
+export const tracks = Object.values(songs);
+export const playable = (track) => !!(track.youtube || track.preview);
+// The 30 artists or albums with the most songs in the playlists.
+const groupBy = (key, kind) => [...new Set(tracks.flatMap(key))].map((name) => {
+  const own = tracks.filter((t) => key(t).includes(name));
+  return { name, kind, sub: kind, cover: own[0].cover, tracks: own };
+}).sort((a, b) => b.tracks.length - a.tracks.length).slice(0, 30);
 export const library = {
-  Playlists: SITE.playlists.map((p) => ({ ...p, kind: 'Public Playlist', sub: `Playlist · ${SITE.name}` })),
-  Artists: groupBy((t) => t.artist.split(', '), 'Artist'),
+  Playlists: spotify.playlists.map((p) => ({ ...p, kind: 'Public Playlist', sub: `Playlist · ${p.by}`, tracks: p.tracks.map((id) => songs[id]) })),
+  Artists: groupBy((t) => t.artists, 'Artist'),
   Albums: groupBy((t) => [t.album], 'Album'),
 };
-export const art = (track) => `https://i.ytimg.com/vi/${track.youtube}/mqdefault.jpg`;
+const [first] = library.Playlists;
 
 let youtube;
 const loadYouTube = () => youtube ??= new Promise((done, fail) => {
@@ -25,7 +32,7 @@ const loadYouTube = () => youtube ??= new Promise((done, fail) => {
 });
 
 export function useMusic(notify) {
-  const [state, set, live] = useLive({ now: null, from: library.Playlists[0].name, queue: library.Playlists[0].tracks, playing: false, shuffle: false, repeat: 0, volume: 60 });
+  const [state, set, live] = useLive({ now: null, from: first.name, queue: first.tracks.filter(playable), playing: false, shuffle: false, repeat: 0, volume: 60 });
 
   const controls = useMemo(() => {
     let player = null;
@@ -33,14 +40,35 @@ export function useMusic(notify) {
     let waiting = null; // a song picked before the player was ready
     let fails = 0;
 
+    // The preview player answers to the YouTube player's names, so the controls work with either.
+    const clip = Object.assign(new Audio(), {
+      volume: live.current.volume / 100,
+      playVideo() { this.play().catch(() => {}); }, pauseVideo() { this.pause(); },
+      getCurrentTime() { return this.currentTime; }, getDuration() { return this.duration || 0; },
+      seekTo(seconds) { this.currentTime = seconds; }, setVolume(volume) { this.volume = volume / 100; },
+    });
+    const onClip = () => !!live.current.now && !live.current.now.youtube;
+    const current = () => onClip() ? clip : live.current.now && ready ? player : null; // null while YouTube loads
+
+    // Without a track, starts at the list's first song that has sound.
     const play = (track, list) => {
-      set({ now: track, ...(list && { queue: list.tracks, from: list.name }) });
-      if (ready) player.loadVideoById(track.youtube); else waiting = track;
+      track ??= list.tracks.find(playable);
+      if (!track) return;
+      set({ now: track, ...(list && { queue: list.tracks.filter(playable), from: list.name }) });
+      waiting = null;
+      if (track.youtube) {
+        clip.pause();
+        if (ready) player.loadVideoById(track.youtube); else waiting = track;
+      } else {
+        if (ready) player.stopVideo();
+        clip.src = track.preview;
+        clip.playVideo();
+      }
     };
     const skip = (step, auto) => {
       const { queue, now, shuffle, repeat } = live.current;
       if (!now) return;
-      if (step < 0 && ready && player.getCurrentTime() > 3) return player.seekTo(0, true);
+      if (step < 0 && current()?.getCurrentTime() > 3) return current().seekTo(0, true);
       const at = queue.indexOf(now);
       if (shuffle && queue.length > 1) {
         const others = queue.filter((t) => t !== now);
@@ -49,6 +77,19 @@ export function useMusic(notify) {
       if (auto && at === queue.length - 1 && !repeat) return set({ playing: false });
       play(queue[(at + step + queue.length) % queue.length]);
     };
+    const ended = () => live.current.repeat === 2 ? play(live.current.now) : skip(1, true);
+    const failed = () => {
+      const { now, queue } = live.current;
+      if (!now) return;
+      if (now.youtube && now.preview) { now.youtube = ''; return play(now); } // the video is blocked here, so use the preview
+      notify(appIcon('spotify'), 'Spotify', `“${now.title}” can’t be played here. Skipping.`);
+      if (++fails < queue.length) skip(1, true); else set({ playing: false });
+    };
+    // Each player reports late, so one that has been switched away from is ignored.
+    clip.onplaying = () => { if (onClip()) { fails = 0; set({ playing: true }); } };
+    clip.onpause = () => { if (onClip() && !clip.ended) set({ playing: false }); };
+    clip.onended = () => { if (onClip()) ended(); };
+    clip.onerror = () => { if (onClip()) failed(); };
 
     // Puts the player in the box and returns its cleanup, for use in an effect.
     const attach = (box) => {
@@ -57,7 +98,7 @@ export function useMusic(notify) {
         if (gone) return;
         const { PlayerState } = window.YT;
         player = new window.YT.Player(box.appendChild(document.createElement('div')), {
-          host: 'https://www.youtube-nocookie.com', width: '100%', height: '100%', videoId: live.current.queue[0].youtube,
+          host: 'https://www.youtube-nocookie.com', width: '100%', height: '100%', videoId: live.current.queue.find((t) => t.youtube)?.youtube,
           playerVars: { controls: 0, playsinline: 1, rel: 0, disablekb: 1, origin: location.origin },
           events: {
             onReady: () => {
@@ -68,27 +109,23 @@ export function useMusic(notify) {
               waiting = null;
             },
             onStateChange: ({ data }) => {
-              if (gone) return;
-              if (data === PlayerState.ENDED) return live.current.repeat === 2 ? play(live.current.now) : skip(1, true);
+              if (gone || onClip()) return;
+              if (data === PlayerState.ENDED) return ended();
               if (data === PlayerState.PLAYING) { fails = 0; set({ playing: true, now: live.current.now || live.current.queue[0] }); }
               if (data === PlayerState.PAUSED) set({ playing: false });
             },
             onAutoplayBlocked: () => notify(appIcon('spotify'), 'Spotify', 'Your browser is holding the sound. Click the video once to start it.'),
-            onError: () => {
-              const { now, queue } = live.current;
-              if (gone || !now) return;
-              notify(appIcon('spotify'), 'Spotify', `“${now.title}” can’t be played here. Skipping.`);
-              if (++fails < queue.length) skip(1, true); else set({ playing: false });
-            },
+            onError: () => { if (!gone && !onClip()) failed(); },
           },
         });
       }).catch(() => notify(appIcon('spotify'), 'Spotify', 'The music player could not load. Check your connection.'));
       return () => {
         gone = true;
-        if (!player) return; // closed before it loaded: a song already picked still plays next time
+        clip.pause();
+        if (!player && !onClip()) return; // closed before it loaded: a song already picked still plays next time
         ready = false;
         waiting = null;
-        player.destroy();
+        player?.destroy();
         player = null;
         box.replaceChildren();
         set({ now: null, playing: false });
@@ -97,15 +134,15 @@ export function useMusic(notify) {
 
     return {
       attach, play, skip,
-      pause: () => ready && player.pauseVideo(),
+      pause: () => current()?.pauseVideo(),
       // Plays or pauses. With nothing picked yet, starts the given list.
-      toggle: (list = library.Playlists[0]) => {
-        if (!live.current.now) return play(list.tracks[0], list);
-        if (ready) live.current.playing ? player.pauseVideo() : player.playVideo();
+      toggle: (list = first) => {
+        if (!live.current.now) return play(null, list);
+        if (live.current.playing) current()?.pauseVideo(); else current()?.playVideo();
       },
-      setVolume: (volume) => { set({ volume }); if (ready) player.setVolume(volume); },
-      seek: (part) => ready && player.seekTo(player.getDuration() * part, true),
-      time: () => ready && live.current.now ? [player.getCurrentTime() || 0, player.getDuration() || 0] : [0, 0],
+      setVolume: (volume) => { set({ volume }); clip.setVolume(volume); if (ready) player.setVolume(volume); },
+      seek: (part) => { const on = current(); on?.seekTo(on.getDuration() * part, true); },
+      time: () => { const on = current(); return on ? [on.getCurrentTime() || 0, on.getDuration() || 0] : [0, 0]; },
       toggleShuffle: () => set({ shuffle: !live.current.shuffle }),
       cycleRepeat: () => set({ repeat: (live.current.repeat + 1) % 3 }),
     };

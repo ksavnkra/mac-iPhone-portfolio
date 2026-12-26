@@ -23,4 +23,15 @@ await click('#dock [aria-label=Finder]'); await sleep(600);
 const pos = `(()=>{const w=document.querySelector('.win');return [w.offsetLeft,w.offsetTop]})()`; const a = await ev(pos); const [x,y] = await p.at('.toolbar h2');
 await p.mouse('mousePressed',x,y); for (let i=1;i<=8;i++) await p.mouse('mouseMoved',x+i*20,y+i*10,{buttons:1}); await p.mouse('mouseReleased',x+160,y+80); await sleep(80); const b = await ev(pos); await ok('no box when dragging a window', box, null); await ok('drag', JSON.stringify([b[0]-a[0],b[1]-a[1]]), [160,80]);
 await click('[aria-label=Zoom]'); await sleep(400); await ok('zoom', `document.querySelector('.win').offsetWidth===innerWidth`); await click('.toolbar h2',{count:2}); await sleep(400); await ok('double-click unzooms, keeps place', pos, b);
-await click('[aria-label=Close]'); await sleep(300); await ok('close', count, 0); done();
+await click('[aria-label=Close]'); await sleep(300); await ok('close', count, 0); // Keyboard in the menus: Enter opens one, and only a fresh Enter picks an item.
+const enter = (type, more = {}) => p.send('Input.dispatchKeyEvent', { type, key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13, ...(type === 'keyDown' && { text: '\r' }), ...more });
+const menuState = `[!!document.querySelector('.menu'), document.activeElement.getAttribute('role'), document.querySelectorAll('#windows .win').length]`;
+const before = await p.ev(`document.querySelectorAll('#windows .win').length`);
+await p.ev(`document.querySelector('[data-menu=Help]').focus()`);
+await enter('keyDown'); await p.sleep(80); await enter('keyDown', { autoRepeat: true }); await enter('keyDown', { autoRepeat: true }); await enter('keyUp'); await p.sleep(400);
+await ok('holding Enter only opens the menu', menuState, [true, 'menuitem', before]);
+await p.key(' ', 'Space', 32, ' '); await p.sleep(400);
+await ok('Space picks nothing', menuState, [true, 'menuitem', before]);
+await p.key('Enter', 'Enter', 13, '\r'); await p.sleep(600);
+await ok('Enter picks the item', `[!!document.querySelector('.menu'), !!document.querySelector('.win[data-id=help]')]`, [false, true]);
+done();

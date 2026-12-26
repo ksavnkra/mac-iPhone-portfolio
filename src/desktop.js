@@ -16,6 +16,6 @@ export function useLive(initial) {
 }
 
 export const calm = matchMedia('(prefers-reduced-motion: reduce)');
-export const small = matchMedia('(max-width: 760px)');
+export const small = matchMedia('(max-width: 760px), (pointer: coarse) and (max-height: 500px)');
 export const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
 export const openUrl = (url) => window.open(url, '_blank', 'noopener');

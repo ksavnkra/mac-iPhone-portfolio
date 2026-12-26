@@ -87,9 +87,11 @@ function Menu({ panel, show }) {
     addEventListener('keydown', onKey);
     return () => removeEventListener('keydown', onKey);
   }, []);
+  // Only a fresh press of Enter picks an item: not Space, and not the Enter still held down from opening the menu.
+  const onlyEnter = (e) => { if (e.key === ' ' || (e.key === 'Enter' && e.repeat)) e.preventDefault(); };
   return (
     // preventDefault on press keeps the text selection for Cut and Copy.
-    <div ref={ref} className="glass menu panel" role="menu" aria-label={panel.menu} onMouseDown={(e) => e.preventDefault()}>
+    <div ref={ref} className="glass menu panel" role="menu" aria-label={panel.menu} onMouseDown={(e) => e.preventDefault()} onKeyDown={onlyEnter} onKeyUp={onlyEnter}>
       {menus[panel.menu].map((item, i) => item === '-' ? <hr key={i} /> : (
         <button key={i} role="menuitem" tabIndex={-1} disabled={!item[2] || (needsWindow.has(item[2]) && !active)} onClick={() => { setPanel(null); start(item[2]); }}>{item[0].replace(SITE.name, name)}<span aria-hidden="true">{item[1]}</span></button>
       ))}
@@ -119,7 +121,7 @@ function ControlCenter() {
       <div className="glass a">{round('wifi', 'wifi', 'Wi-Fi')}<span><b>Wi-Fi</b>{toggles.wifi ? 'Cave_5G' : 'Off'}</span></div>
       <div className="glass b">{round('bt', 'bt', 'Bluetooth')}</div>
       <div className="glass c">{round('air', 'air', 'AirDrop')}</div>
-      <div className="glass d mini"><Cover track={track} /><b>{track.title}</b><span>{track.artist.split(',')[0]}<button aria-label={music.playing ? 'Pause' : 'Play'} onClick={play}><Icon name={music.playing ? 'pause' : 'play'} /></button></span></div>
+      <div className="glass d mini"><Cover src={track.cover} /><b>{track.title}</b><span>{track.artists[0]}<button aria-label={music.playing ? 'Pause' : 'Play'} onClick={play}><Icon name={music.playing ? 'pause' : 'play'} /></button></span></div>
       <div className="glass e">{round('dnd', 'moon', 'Do Not Disturb')}<span><b>Do Not Disturb</b>{toggles.dnd ? 'Until sunrise' : 'Off'}</span></div>
       <div className="glass n">{round('night', 'bat', 'Night Mode')}<span><b>Night Mode</b>{toggles.night ? 'You are Batman until sunrise' : 'Off'}</span></div>
       <label className="glass f"><b>Display</b><span><Icon name="sun" /><Range min={20} value={brightness} onChange={(e) => setBrightness(+e.target.value)} /></span></label>

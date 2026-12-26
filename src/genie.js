@@ -12,7 +12,10 @@ const mix = (a, b, t) => a + (b - a) * t;
 export function still(win) {
   const copy = win.cloneNode(true);
   const from = win.querySelectorAll('*');
+  const { bottom } = win.getBoundingClientRect();
   copy.querySelectorAll('*').forEach((el, i) => {
+    // Every band gets a copy, so rows of a long list that are out of sight below are left out.
+    if (el.matches('.entry, .tr') && from[i].getBoundingClientRect().top > bottom) return el.remove();
     el.removeAttribute('id');
     if (from[i].scrollTop && el.firstElementChild) el.firstElementChild.style.marginTop = `${-from[i].scrollTop}px`;
     if (el.tagName === 'IFRAME') {

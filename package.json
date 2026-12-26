@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node test/windows.mjs && node test/finder.mjs"
+    "spotify": "node scripts/spotify.mjs",
+    "test": "node test/windows.mjs && node test/finder.mjs && node test/spotify.mjs && node test/phone.mjs && node test/phone.mjs sideways"
   },
   "dependencies": {
     "react": "^19.3.1",
