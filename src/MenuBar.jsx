@@ -130,7 +130,7 @@ function ControlCenter() {
   );
 }
 
-const events = [[SITE.name, '#0a84ff', SITE.calendar.day], ['Batman', '#ffd60a', SITE.calendar.night]];
+export const events = [[SITE.name, '#0a84ff', SITE.calendar.day], ['Batman', '#ffd60a', SITE.calendar.night]];
 function Calendar({ now }) {
   const { setPanel, start } = useDesktop();
   const lead = new Date(now.getFullYear(), now.getMonth(), 1).getDay();

@@ -12,6 +12,11 @@ const sections = [
   ['Locations', [['cloud', 'iCloud Drive'], ['folder', 'Cave HD'], ['globe', 'Network'], ['trash', 'Trash']]],
 ];
 
+export const share = (d) => {
+  if (navigator.share) return navigator.share({ title: document.title, url: location.href }).catch(() => {});
+  navigator.clipboard?.writeText(location.href).then(() => d.notify(appIcon('finder'), 'Finder', 'Link copied.'));
+};
+
 export default function Finder({ id }) {
   const d = useDesktop();
   const { place, view, past, future, query, selected } = d.finder;
@@ -19,11 +24,6 @@ export default function Finder({ id }) {
   const items = locked ? [] : places[place].filter((i) => i.name.toLowerCase().includes(query.toLowerCase()));
   const current = items[selected] || items[0];
   const open = (item) => item.go ? d.finderGo(item.go) : item.open(d);
-
-  const share = () => {
-    if (navigator.share) return navigator.share({ title: document.title, url: location.href }).catch(() => {});
-    navigator.clipboard?.writeText(location.href).then(() => d.notify(appIcon('finder'), 'Finder', 'Link copied.'));
-  };
 
   const files = items.map((item, n) => (
     <button
@@ -49,7 +49,7 @@ export default function Finder({ id }) {
         <Pill><Tool icon="L" label="Back" disabled={!past.length} onClick={() => d.finderTravel('past', 'future')} /><u /><Tool icon="Rr" label="Forward" disabled={!future.length} onClick={() => d.finderTravel('future', 'past')} /></Pill>
         <h2>{place}</h2>
         <Pill role="group" aria-label="View">{views.map(([v, label]) => <Tool key={v} icon={v} label={`Show as ${label}`} on={view === v} onClick={() => d.setFinder({ view: v })} />)}</Pill>
-        <Pill><Tool icon="share" label="Copy link to this portfolio" onClick={share} /></Pill>
+        <Pill><Tool icon="share" label="Copy link to this portfolio" onClick={() => share(d)} /></Pill>
         <Search value={query} onChange={(q) => d.setFinder({ query: q, selected: 0 })} />
       </Toolbar>
       {place === 'Trash' && <div className="strip">Trash<button className="btn" onClick={() => d.notify(appIcon('trash'), 'Trash', 'These items can’t be deleted because someone keeps putting them back.')}>Empty</button></div>}
@@ -63,7 +63,7 @@ export default function Finder({ id }) {
   </>;
 }
 
-function CaveLock() {
+export function CaveLock() {
   const d = useDesktop();
   const [hint, setHint] = useState(false);
   const submit = (e) => {
@@ -89,7 +89,7 @@ function CaveLock() {
   );
 }
 
-const LinkButton = ({ label, url, className = '' }) => url
+export const LinkButton = ({ label, url, className = '' }) => url
   ? <a className={`btn ${className}`} href={url} target="_blank" rel="noopener">{label}</a>
   : <button className={`btn ${className}`} disabled>{label}</button>;
 

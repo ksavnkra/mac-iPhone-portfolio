@@ -39,6 +39,7 @@ export function useMusic(notify) {
     let ready = false;
     let waiting = null; // a song picked before the player was ready
     let fails = 0;
+    let started = false; // whether the current song has been heard
 
     // The preview player answers to the YouTube player's names, so the controls work with either.
     const clip = Object.assign(new Audio(), {
@@ -56,6 +57,7 @@ export function useMusic(notify) {
       if (!track) return;
       set({ now: track, ...(list && { queue: list.tracks.filter(playable), from: list.name }) });
       waiting = null;
+      started = false;
       if (track.youtube) {
         clip.pause();
         if (ready) player.loadVideoById(track.youtube); else waiting = track;
@@ -81,6 +83,11 @@ export function useMusic(notify) {
     const failed = () => {
       const { now, queue } = live.current;
       if (!now) return;
+      // YouTube gives some visitors only the first minute. Going back to the start as a preview would be worse than moving on.
+      if (now.youtube && started) {
+        notify(appIcon('spotify'), 'Spotify', `YouTube cut “${now.title}” short.`);
+        return skip(1, true);
+      }
       if (now.youtube && now.preview) { now.youtube = ''; return play(now); } // the video is blocked here, so use the preview
       notify(appIcon('spotify'), 'Spotify', `“${now.title}” can’t be played here. Skipping.`);
       if (++fails < queue.length) skip(1, true); else set({ playing: false });
@@ -111,10 +118,10 @@ export function useMusic(notify) {
             onStateChange: ({ data }) => {
               if (gone || onClip()) return;
               if (data === PlayerState.ENDED) return ended();
-              if (data === PlayerState.PLAYING) { fails = 0; set({ playing: true, now: live.current.now || live.current.queue[0] }); }
+              if (data === PlayerState.PLAYING) { fails = 0; started = true; set({ playing: true, now: live.current.now || live.current.queue[0] }); }
               if (data === PlayerState.PAUSED) set({ playing: false });
             },
-            onAutoplayBlocked: () => notify(appIcon('spotify'), 'Spotify', 'Your browser is holding the sound. Click the video once to start it.'),
+            onAutoplayBlocked: () => notify(appIcon('spotify'), 'Spotify', 'Your browser is holding the sound. Press the video once to start it.'),
             onError: () => { if (!gone && !onClip()) failed(); },
           },
         });
@@ -135,6 +142,7 @@ export function useMusic(notify) {
     return {
       attach, play, skip,
       pause: () => current()?.pauseVideo(),
+      stop: () => set({ now: null, playing: false }),
       // Plays or pauses. With nothing picked yet, starts the given list.
       toggle: (list = first) => {
         if (!live.current.now) return play(null, list);

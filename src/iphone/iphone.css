@@ -1,0 +1,299 @@
+/* The iPhone view. 1rem is 10px here. Apple's own status bar and Safari's bars are around it, so it draws neither. */
+html{font-size:10px!important}
+body{background:#000;font-size:1.7rem;line-height:2.2rem}
+.phone{position:absolute;inset:0;overflow:hidden;background:#000 url(/assets/iphone-wall-day.webp) center/cover;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+.phone.lit{background-image:url(/assets/iphone-wall-sig.webp)}
+.phone .grow{flex:1;min-width:0}
+.phone button{cursor:pointer}
+.phone .glass{border-radius:2.4rem;background:rgba(60,60,64,.55);box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
+.under-lock{position:absolute;inset:0}
+.signal .under-lock{visibility:hidden}
+
+/* ---------- Lock Screen ---------- */
+.lock{position:absolute;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;padding:3.4vh 1.4rem 1.2rem;text-align:center;touch-action:none;background:#000 url(/assets/iphone-wall-day.webp) center/cover}
+.lit .lock{background-image:url(/assets/iphone-wall-sig.webp)}
+.lock.leaving{transform:translateY(-102%)!important;transition:transform .45s cubic-bezier(.32,.72,0,1);pointer-events:none}
+.when{flex:1}
+.when p{font-size:2.2rem;line-height:2.8rem;font-weight:600}
+.when strong{display:block;font-size:11.6rem;line-height:11.8rem;font-weight:600;letter-spacing:-.3rem;font-variant-numeric:tabular-nums;color:#e9e9ec}
+.when b{font-weight:600;color:#cfcfd4}
+.phone .note{width:100%;align-items:center;padding:1.4rem;font-size:1.5rem;line-height:2rem;text-align:left}
+.phone .note img{width:4.6rem;height:4.6rem;margin:-.3rem}
+.torch{width:100%;display:flex;justify-content:space-between;align-items:center;padding:2.2rem 3rem 0}
+.torch .glass{width:5.2rem;height:5.2rem;border-radius:50%;display:grid;place-items:center}
+.torch .ic{width:2.4rem;height:2.4rem}
+.open{height:4.4rem;font-size:1.5rem;font-weight:500;color:#cfcfd4}
+
+/* ---------- Home Screen ---------- */
+.home{position:absolute;inset:0;max-width:44rem;margin:auto;display:flex;flex-direction:column;padding:1.2rem 2.4rem .8rem}
+.widgets,.dock,.grid{display:flex;justify-content:space-between}
+.home button{text-align:center}
+.label{display:block;margin-top:.6rem;font-size:1.2rem;line-height:1.5rem;font-weight:500;white-space:nowrap;text-shadow:0 1px .3rem rgba(0,0,0,.6)}
+.lit .label{text-shadow:0 0 .2rem #000,0 0 .4rem #000,0 0 .8rem #000}
+.widgets button{width:calc(50% - 1rem)}
+.widgets .tile{display:block;height:15rem;border-radius:2.6rem;overflow:hidden;text-align:left}
+.cal{padding:1.3rem 1.4rem;background:#1c1c1e}
+.cal em{display:block;font-size:1.2rem;line-height:1.4rem;font-weight:700;font-style:normal;text-transform:uppercase;color:#ff453a}
+.cal strong{display:block;font-size:3.4rem;line-height:3.6rem;font-weight:400}
+.cal .event{display:block;margin:.7rem 0 0;padding:0 0 0 .8rem;border-left:.3rem solid #0a84ff;font-size:1.2rem;line-height:1.5rem;color:#a9a9ae;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cal.night .event{border-color:#ffd60a}
+.cal .event b{font-size:1.3rem;font-weight:600}
+.widgets .sticky{padding:3.6rem 1.4rem 1rem;background:linear-gradient(#feda3d 2.6rem,#fef49c 2.6rem);color:#1d1d1f;font-size:1.7rem;line-height:2.3rem;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(4,6.8rem);row-gap:1.6rem;margin-top:2rem}
+.grid .tile,.dock .tile{position:relative;display:flex;width:6.2rem;height:6.2rem;margin:0 auto;border-radius:1.5rem}
+/* The icon files have an empty margin; drawing them larger makes the artwork fill its place. */
+.grid .tile img,.dock .tile img{flex:none;width:7.4rem;height:7.4rem;margin:-.6rem}
+.tile svg{width:100%;height:100%}
+.home button:active .tile{filter:brightness(.7)}
+.phone .badge{position:absolute;right:-.7rem;top:-.7rem;width:2.4rem;height:2.4rem;border-radius:50%;background:#ff3b30;font-size:1.5rem;line-height:2.4rem;font-weight:500}
+.search.glass{margin:auto auto 1.4rem;height:3rem;padding:0 1.3rem;border-radius:1.5rem;display:flex;align-items:center;gap:.5rem;font-size:1.3rem;font-weight:500;position:relative}
+.search.glass::before{content:"";position:absolute;inset:-.7rem}
+.search .ic{width:1.3rem;height:1.3rem;stroke-width:2.4}
+.phone .dock{margin:0 -1.2rem;height:9rem;align-items:center;padding:0 1.7rem;border-radius:3.6rem}
+
+/* ---------- An open app ---------- */
+.app{position:absolute;inset:0;z-index:5;overflow:hidden;background:#000;view-transition-name:app}
+.homebar{position:absolute;left:50%;bottom:0;z-index:4;width:20rem;height:3rem;transform:translateX(-50%);touch-action:none}
+.homebar::before{content:"";position:absolute;left:3rem;right:3rem;bottom:.8rem;height:.5rem;border-radius:.3rem;background:#fff;box-shadow:0 0 .4rem rgba(0,0,0,.5)}
+.view{position:absolute;inset:0;overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:none;padding:0 1.6rem 4.4rem;scroll-timeline:--page block}
+.view>.large{margin:1.6rem 0 1.4rem;font-size:3.4rem;line-height:4.1rem;letter-spacing:-.02em}
+.view>.nav+.large{margin-top:.6rem}
+.nav{position:sticky;top:0;z-index:3;margin:0 -1.6rem;padding:0 1.6rem;height:5.6rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:linear-gradient(#000 60%,transparent)}
+.nav b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav i{width:4.4rem}
+.nav.late b{opacity:0}
+@supports (animation-timeline:--page){.nav.late b{animation:appear linear both;animation-timeline:--page;animation-range:3rem 6rem}}
+@keyframes appear{to{opacity:1}}
+.round-btn{width:4.4rem;height:4.4rem;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(48,48,52,.8);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.round-btn .ic{width:2.2rem;height:2.2rem}
+.phone .btn{height:3.2rem;padding:0 1.7rem;border-radius:1.6rem;font-size:1.5rem;font-weight:600;background:#2c2c2f;color:#409cff;flex:none}
+.phone .btn.blue{background:#0a7aff;color:#fff}
+.group{padding:0 1.6rem;border-radius:2.6rem;background:#1c1c1e}
+.group+.group{margin-top:1.8rem}
+.over{margin:2rem 1.6rem .7rem;font-size:1.3rem;line-height:1.8rem;font-weight:600;text-transform:uppercase;color:#98989f}
+.large+.over{margin-top:.2rem}
+.li{width:100%;min-height:5rem;padding:.8rem 0;display:flex;align-items:center;gap:1.2rem}
+.li+.li{border-top:1px solid #2f2f33}
+.li b{display:block;font-weight:500}
+.li small{display:block;font-size:1.3rem;line-height:1.7rem;color:#98989f}
+.li>.ic:last-child{width:1.5rem;height:1.5rem;color:#6b6b70}
+.li .dim{font-size:1.5rem;color:#98989f;text-align:right}
+.li small+.dim,.li:has(small)>.dim{max-width:42%;font-size:1.3rem;line-height:1.7rem}
+.blue-icons .li>.ic:first-child{width:2.2rem;height:2.2rem;color:#3b9bff}
+.li>.bar{width:.4rem;height:3.4rem;border-radius:.2rem}
+.phone .shot{display:grid;place-items:center;width:100%;aspect-ratio:1.75;object-fit:cover;border-radius:1.6rem;background:#2a2a2d;color:#98989f;font-size:1.5rem}
+
+.phone .page{width:100%;min-height:calc(100% - 6rem);padding:2.2rem 2rem;border-radius:.6rem;font-size:1.4rem;line-height:1.9rem}
+.phone .page h1{font-size:3rem;line-height:3.4rem}
+.phone .page h3{font-size:1.6rem;margin-top:1.8rem}
+.phone .page h4{margin-top:.9rem;font-size:1.45rem}
+.view iframe{width:100%;height:calc(100% - 6rem);border:0;border-radius:.6rem;background:#fff}
+
+.proj{display:block;width:100%;margin-bottom:1.8rem;border-radius:2.2rem;overflow:hidden;background:#1c1c1e}
+.proj .shot{border-radius:0}
+.proj .li{padding:1.4rem 1.6rem}
+.proj b{font-size:1.8rem;font-weight:600}
+.proj small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:1.4rem;line-height:1.8rem}
+.proj .btn{background:#353539}
+.head{display:flex;gap:1.6rem;margin-top:.4rem}
+.head>img,.head>i{width:11.2rem;height:11.2rem;flex:none;border-radius:2.6rem;object-fit:cover;display:grid;place-items:center;font-size:5.2rem;line-height:1;font-weight:700;font-style:normal;background:linear-gradient(#47474d,#1f1f22)}
+.head h1{font-size:2.2rem;line-height:2.8rem}
+.head p{color:#a0a0a6;font-size:1.5rem;margin-bottom:1.4rem}
+.facts{display:flex;margin:2rem 0;padding:1.2rem 0;border:solid #2c2c2f;border-width:1px 0}
+.facts div{flex:1;min-width:0;padding:0 .6rem;text-align:center}
+.facts div+div{border-left:1px solid #2c2c2f}
+.facts dt{font-size:1.1rem;line-height:1.6rem;font-weight:600;text-transform:uppercase;color:#98989f}
+.facts dd{font-size:1.6rem;font-weight:600;color:#d0d0d4;overflow-wrap:anywhere}
+.view>.text{margin-top:1.6rem;color:#dcdce0}
+
+.notes{padding-left:2.2rem;padding-right:2.2rem;user-select:text;-webkit-user-select:text}
+.notes>small{display:block;text-align:center;font-size:1.3rem;color:#98989f}
+.notes>h1{margin:1.4rem 0 1rem;font-size:3rem;line-height:3.8rem}
+.notes>p{margin-bottom:1.8rem;font-size:1.8rem;line-height:2.6rem;color:#ececee}
+
+.contact{text-align:center}
+.contact .nav b,.project .nav b{visibility:hidden}
+.contact>.photo{width:13.2rem;height:13.2rem;margin:-1.6rem auto 1.2rem}
+.contact>.initial{font-size:5.6rem}
+.contact>h1{font-size:3.2rem;line-height:3.8rem}
+.contact>p{color:#a0a0a6}
+.contact .group,.contact .over{text-align:left}
+.acts{display:flex;gap:.8rem;margin:2rem 0 1.8rem}
+.acts>*{flex:1;height:6.2rem;border-radius:1.8rem;background:#1c1c1e;color:#409cff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;font-size:1.2rem;line-height:1.5rem}
+.acts :disabled{opacity:1;color:#77777d}
+.acts .ic{width:2.1rem;height:2.1rem}
+.two small{color:#dcdce0;font-size:1.4rem}
+.two .li{user-select:text;-webkit-user-select:text;overflow-wrap:anywhere}
+.li .initial{width:3.6rem;height:3.6rem;font-size:1.6rem}
+.owner .initial{width:5.6rem;height:5.6rem;font-size:2.4rem}
+.owner b{font-size:2rem;font-weight:600}
+.night .initial{background:#ffd60a;color:#000}
+
+.talkto{display:flex;flex-direction:column;padding:0 0 3rem}
+.talkto header{position:relative;flex:none;display:flex;flex-direction:column;align-items:center;gap:.4rem;padding:.8rem 0}
+.talkto header .round-btn{position:absolute;left:1.6rem;top:.6rem}
+.talkto header .photo{width:5.2rem;height:5.2rem;font-size:2.4rem}
+.talkto h1{font-size:1.4rem;line-height:1.8rem;font-weight:600}
+.phone .chat{flex:1;min-height:0;gap:.5rem;padding:.4rem 1.6rem;font-size:1.6rem;line-height:2.1rem;scrollbar-width:none}
+.phone .chat p{max-width:76%;padding:.8rem 1.4rem;border-radius:2rem;background:#2a2a2d}
+.phone .chat .mine{background:#0a7aff}
+.phone .chat h3{font-size:1.2rem}
+.phone .write{margin:.8rem 1.6rem .4rem;height:4rem;border-radius:2rem;font-size:1.6rem}
+
+.under-title{margin:-.8rem 0 1.6rem;font-size:1.5rem;color:#a0a0a6}
+.photos{margin:0 -1.6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.photos img{width:100%;aspect-ratio:1;object-fit:cover}
+.viewer{overflow:hidden;padding-bottom:0}
+.viewer .nav{position:absolute;left:1.6rem;right:1.6rem;background:none}
+.strip-x{position:absolute;inset:0;display:flex;overflow:auto hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.strip-x figure{flex:none;width:100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;padding-bottom:3rem}
+.strip-x img{width:100%;min-height:0;object-fit:contain}
+.strip-x figcaption{padding:1.4rem 2rem 0;font-size:1.6rem;color:#c9c9ce}
+.strip-x b{display:block;font-size:1.3rem;font-weight:600;color:#98989f}
+.view>pre{flex:none;padding:1.6rem;border-radius:2rem;background:#1c1c1e;font-size:1.4rem}
+.docs .pic{width:4.4rem;height:4.4rem;display:grid;place-items:center;flex:none}
+.docs .folder{width:4.4rem;height:3.5rem}
+.docs .paper{width:3rem;height:3.9rem}
+.docs .picture{width:4.4rem;height:4.4rem;border-radius:.8rem;object-fit:cover}
+.phone .cave{padding:9vh 1.2rem 0;font-size:1.7rem;color:#a0a0a6;text-align:center}
+.phone .cave>.ic{width:5.4rem;height:5.4rem}
+.phone .cave b{font-size:2.4rem;line-height:3rem}
+.phone .cave input{width:100%;max-width:36rem;height:5rem;margin:1.4rem 0 .4rem;padding:0 2rem;border-radius:2.5rem;background:#1c1c1e;box-shadow:none}
+.phone .cave input:focus{box-shadow:inset 0 0 0 2px #0a7aff}
+.phone .cave .actions{width:100%;max-width:36rem;flex-direction:column-reverse;align-items:stretch}
+.phone .cave .btn{height:5rem;border-radius:2.5rem;justify-content:center;font-size:1.7rem}
+.phone .cave .btn:not(.blue){background:none}
+.phone .switch{width:6.2rem;height:2.8rem;border-radius:1.4rem;flex:none}
+.phone .switch::before{content:"";position:absolute;inset:-.9rem 0}
+.phone .switch::after{width:3.8rem;height:2.4rem;border-radius:1.2rem}
+.phone .switch[aria-checked=true]::after{left:2.2rem}
+
+/* ---------- Spotify ---------- */
+.spot{position:absolute;inset:0;overflow:clip;padding:0 0 2.2rem;background:#121212}
+.spot .pane.list{flex:1;border-radius:0;scrollbar-width:none}
+.spot .hero{align-items:center;gap:1.6rem;padding:2rem 1.6rem 2.4rem;background:linear-gradient(var(--tint),#121212)}
+.spot .hero>.face,.spot .hero>.cover{width:10.4rem;height:10.4rem}
+.spot .hero h1{font-size:2.8rem;line-height:3.2rem;font-weight:800;letter-spacing:-.03em}
+.spot .hero p,.spot .hero div>span{font-size:1.4rem;color:#c4c4c4}
+.spot .over-hero{position:sticky;top:.8rem;left:1.2rem;z-index:2;margin:.8rem 0 -5.2rem 1.2rem}
+.spot .over-hero+.hero{padding-top:6.4rem}
+.tabbed{padding:0 1.6rem 2rem}
+.tabbed>h1{margin:1.6rem 0;font-size:2.6rem;line-height:3.2rem}
+.tabbed h2{margin-bottom:1.2rem;font-size:2.1rem}
+.spot .follow{margin-bottom:1.8rem}
+.spot .find{width:100%;height:4.6rem;margin-bottom:1rem;border-radius:.8rem;background:#fff;color:#121212;font-size:1.6rem;display:flex}
+.spot .find input{color:#121212}
+.tabbed .hero{display:none}
+.tabbed .under{background:none;margin:0 -1.6rem}
+.tabbed .chips{padding:0 0 1rem}
+.tabbed .chips button{padding:.8rem 1.4rem;border-radius:2rem;font-size:1.3rem}
+.spot .entry{padding:.6rem 0;font-size:1.3rem}
+.spot .entry .cover{width:5.6rem;height:5.6rem}
+.spot .entry b{font-size:1.6rem}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.tiles button{height:5.6rem;border-radius:.6rem;overflow:hidden;display:flex;align-items:center;gap:.9rem;background:#2a2a2a}
+.tiles .cover{width:5.6rem;height:5.6rem;border-radius:0}
+.tiles b{flex:1;min-width:0;padding-right:.6rem;font-size:1.3rem;line-height:1.6rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
+.spot .bar .mode{width:4.4rem;height:4.4rem;margin:0 -1.2rem;display:grid;place-items:center}
+.spot .tr{height:5.6rem;font-size:1.3rem}
+.spot .tr .cover{width:4.4rem;height:4.4rem}
+.spot .tr .t b{font-size:1.6rem;line-height:2rem}
+.spot .tr.th{display:none}
+.playing{flex:none;margin:0 .8rem;padding:1rem;border-radius:1.2rem;background:#4a1f35;display:flex;gap:1.4rem}
+/* The player has to exist before the first song. Nothing plays while it is out of sight. */
+.playing.idle{position:absolute;right:0;opacity:0;pointer-events:none}
+.spot .screen{width:200px;height:200px;flex:none}
+.about-now{flex:1;min-width:0;display:flex;flex-direction:column;font-size:1.4rem;color:#d8c5ce}
+.about-now small{font-size:1.2rem;line-height:1.6rem}
+.about-now b{margin-top:.6rem;font-size:1.8rem;line-height:2.2rem;color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.about-now>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctl{margin-top:auto;display:flex;align-items:center;justify-content:space-between;color:#fff}
+.ctl button{width:4.4rem;height:4.4rem;display:grid;place-items:center}
+.ctl .ic{width:2.4rem;height:2.4rem}
+.ctl .disc.white{width:4.4rem;height:4.4rem}
+.about-now .time{flex-wrap:wrap;gap:0;font-size:1.1rem}
+.about-now .time input{order:-1;flex:1 0 100%;height:2.2rem;--rest:#80606f}
+.about-now .time span:last-child{margin-left:auto;text-align:right}
+.tabs-bar{flex:none;display:flex;padding:.8rem 1.6rem 1rem}
+.tabs-bar button{flex:1;height:4.6rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;font-size:1.1rem;line-height:1.4rem;color:#b3b3b3}
+.tabs-bar [aria-current]{color:#fff}
+.tabs-bar .ic{width:2.3rem;height:2.3rem}
+
+/* ---------- The player over the other screens. They make room, so it covers nothing. ---------- */
+.stop{display:none}
+.pip{z-index:21;background:none;pointer-events:none;view-transition-name:pip}
+.pip .spot{background:none}
+.pip .pane,.pip .tabs-bar,.pip .homebar{display:none}
+.pip .playing{position:absolute;left:0;right:0;bottom:10.6rem;max-width:44rem;margin:0 auto;width:calc(100% - 1.6rem);pointer-events:auto;box-shadow:0 .6rem 2.4rem rgba(0,0,0,.5)}
+.pip .about-now{position:relative}
+.pip .about-now small,.pip .about-now b{padding-right:3rem}
+.pip .stop{position:absolute;right:-1rem;top:-1rem;width:4.4rem;height:4.4rem;display:grid;place-items:center}
+.stop .ic{width:1.6rem;height:1.6rem}
+.signal .pip{visibility:visible}
+.phone:has(.app:not(.pip)) .pip .playing{bottom:2.6rem}
+.phone:has(.pip) .app:not(.pip)>:not(.homebar){bottom:25.4rem}
+.phone:has(.pip) .search{visibility:hidden}
+.phone:has(.pip) .siri{bottom:33.4rem;max-height:calc(100% - 35rem)}
+@media (orientation:portrait) and (max-height:715px){.phone:has(.pip) .widgets{display:none}.phone:has(.pip) .grid{margin-top:0}}
+
+/* ---------- Siri and banners ---------- */
+.siri-back{position:absolute;inset:0;z-index:20;background:rgba(0,0,0,.6);animation:fade .25s}
+@keyframes fade{from{opacity:0}}
+.phone .siri{position:absolute;inset:auto 1.6rem 1.6rem;top:auto;width:auto;transform:none;display:flex;flex-direction:column-reverse;gap:1.2rem;max-height:calc(100% - 3.2rem)}
+.phone .siri form{height:5.4rem;flex:none;border-radius:2.7rem;background:rgba(44,44,48,.95)}
+.phone .siri input{height:100%;font-size:1.7rem!important}
+.phone .siri form img{width:3.4rem;height:3.4rem;margin-left:-.8rem}
+.phone .answer{margin:0;overflow:auto;border-radius:2.8rem;background:rgba(44,44,48,.95)}
+.phone .answer h3{font-size:1.3rem}
+.phone .answer>button:not(.btn){height:4.6rem;font-size:1.6rem;background:none}
+.phone .reply{font-size:2.1rem;line-height:2.8rem;font-weight:500}
+.phone .asked span{font-size:1.6rem}
+/* The glow runs around the whole screen, as on an iPhone. */
+.phone .siri.glow::before{content:none}
+.siri-back:has(.glow)::before{content:"";position:absolute;inset:-.8rem;border:1.3rem solid;border-image:linear-gradient(#ff8a3d,#ff4f79 25%,#c65cff 60%,#2fd0ff) 1;filter:blur(.8rem);pointer-events:none}
+.siri-back:has(.hearing)::before{animation:hear 1.6s ease-in-out infinite}
+.phone #notice{left:1rem;right:1rem;top:.8rem;width:auto;max-width:42rem;margin:auto;z-index:60}
+.phone #notice .note{background:rgba(48,48,52,.94);animation:drop .4s cubic-bezier(.32,.72,0,1)}
+@keyframes drop{from{transform:translateY(-140%)}}
+
+/* ---------- Moving between them ---------- */
+::view-transition-old(root){display:none}
+::view-transition-new(root){animation:none}
+::view-transition-group(app){animation-duration:.42s;animation-timing-function:cubic-bezier(.32,.72,0,1)}
+::view-transition-old(app),::view-transition-new(app){width:100%;height:100%;object-fit:cover;object-position:top;animation-duration:.3s}
+[data-nav=open]::view-transition-image-pair(app),[data-nav=home]::view-transition-image-pair(app){overflow:clip;border-radius:2.6rem}
+[data-nav=push]::view-transition-new(app),[data-nav=pop]::view-transition-old(app){z-index:1;mix-blend-mode:normal;animation:from-right .42s cubic-bezier(.32,.72,0,1) both}
+[data-nav=push]::view-transition-old(app),[data-nav=pop]::view-transition-new(app){mix-blend-mode:normal;animation:to-left .42s cubic-bezier(.32,.72,0,1) both}
+[data-nav=pop]::view-transition-old(app),[data-nav=pop]::view-transition-new(app){animation-direction:reverse}
+@keyframes from-right{from{transform:translateX(100%)}}
+@keyframes to-left{to{transform:translateX(-28%);filter:brightness(.6)}}
+
+/* ---------- Held sideways ---------- */
+@media (orientation:landscape){
+  .phone,.lock{background-position:50% 63%}
+  .home{max-width:none;display:grid;grid-template-columns:minmax(0,36rem) minmax(25rem,1fr);align-content:space-between;column-gap:2rem;padding:1.2rem 3rem .8rem}
+  .grid{margin:0;align-content:center;grid-template-columns:repeat(4,1fr)}
+  .widgets .sticky{font-size:1.5rem;line-height:2rem}
+  .search.glass{display:none}
+  .phone .dock{grid-column:1/-1;width:36rem;height:7.8rem;margin:auto}
+  .when strong{font-size:7rem;line-height:7rem}
+  .phone .note{max-width:42rem}
+  .torch{padding-top:.8rem}
+  .view{padding-left:max(1.6rem,calc(50% - 30rem));padding-right:max(1.6rem,calc(50% - 30rem))}
+  .viewer,.talkto{padding-left:0;padding-right:0}
+  .photos{grid-template-columns:repeat(5,1fr)}
+  .phone .cave{padding-top:0}
+  /* The list on the left, the player on the right. */
+  .spot{display:grid;grid-template:1fr auto/1fr auto;padding-bottom:1.8rem}
+  .playing{grid-row:1/3;grid-column:2;width:21.6rem;margin:.8rem;padding:.8rem;flex-direction:column;gap:.2rem;overflow:auto}
+  .about-now small,.about-now>span{display:none}
+  .about-now b{margin:0;-webkit-line-clamp:1}
+  .about-now .time span{display:none}
+  .tabs-bar{grid-row:2;grid-column:1;padding-bottom:.4rem}
+  .pip .playing,.phone:has(.app:not(.pip)) .pip .playing{left:auto;right:.8rem;top:.8rem;bottom:auto;width:21.6rem;max-height:calc(100% - 1.6rem)}
+  .phone:has(.pip) .app:not(.pip)>:not(.homebar){bottom:0;right:23.2rem}
+  .phone:has(.pip) .view{padding-left:1.6rem;padding-right:1.6rem}
+  .phone:has(.pip) .home{padding-right:24.6rem;grid-template-columns:1fr}
+  .phone:has(.pip) .widgets{display:none}
+  .phone:has(.pip) .siri{bottom:1.6rem;right:24rem;max-height:calc(100% - 3.2rem)}
+}

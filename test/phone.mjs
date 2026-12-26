@@ -1,7 +1,7 @@
-// Run 'npm run dev' first, then 'npm test'. A phone upright, or held sideways with 'node test/phone.mjs sideways'.
+// Run 'npm run dev' first, then 'npm test'. The Mac on a small touch screen, or in half of a tablet's with 'node test/phone.mjs sideways'.
 import { open, kit } from './chrome.mjs';
-const sideways = process.argv[2] === 'sideways'; const [w, h] = sideways ? [667, 330] : [390, 844];
-const p = await open({ w, h, mobile: true, port: sideways ? 9406 : 9405 }); const { ok, menu, done } = kit(p); const { ev, sleep, send, at } = p;
+const sideways = process.argv[2] === 'sideways'; const [w, h] = sideways ? [667, 330] : [620, 844];
+const p = await open({ w, h, mobile: true, screen: 800, port: sideways ? 9406 : 9405 }); const { ok, menu, done } = kit(p); const { ev, sleep, send, at } = p;
 const touch = async (type, x, y) => { await send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y }] }); await sleep(30); };
 const tap = async (sel) => { const [x, y] = await at(sel); await touch('touchStart', x, y); await touch('touchEnd'); await sleep(500); };
 const [nx, ny] = await ev(`(()=>{const r=sticky.getBoundingClientRect();return [r.x,r.y]})()`);

@@ -6,6 +6,7 @@ import { Lights, Pill, Search, SideItem, Sidebar, Tool, Toolbar } from '../Windo
 
 const Facts = ({ rows }) => <dl>{rows.flatMap(([k, v]) => [<dt key={k}>{k}</dt>, <dd key={`${k}-`}>{v}</dd>])}</dl>;
 
+export const specs = [['Chip', 'Black coffee'], ['Memory', 'Never forgets a face'], ['Startup disk', 'Cave HD'], ['Serial number', 'DC27051939'], ['Location', SITE.city]];
 export function AboutMac({ id }) {
   const d = useDesktop();
   return (
@@ -13,7 +14,7 @@ export function AboutMac({ id }) {
       <div className="plain" data-drag><Lights id={id} /></div>
       <div className="macbook"><img src="assets/wallpaper.webp" alt="" /></div>
       <h1>{d.name}</h1><p>{SITE.role}, {new Date().getFullYear()}</p>
-      <Facts rows={[['Chip', 'Black coffee'], ['Memory', 'Never forgets a face'], ['Startup disk', 'Cave HD'], ['Serial number', 'DC27051939'], ['Location', SITE.city], ['macOS', 'Golden Gate 27']]} />
+      <Facts rows={[...specs, ['macOS', 'Golden Gate 27']]} />
       <button className="btn" onClick={() => d.open('about')}>More Info…</button>
       <small>Regular hours: 9 to 5.<br />Other hours: private.</small>
     </div>
@@ -29,14 +30,15 @@ export function Resume({ id }) {
     </div>
   );
   return (
-    <Paper id={id} title="Resume.pdf">
-      <h1>{SITE.name}</h1><p>{SITE.role} · [Email] · {SITE.city}</p>
-      <h3>Experience</h3>{job}{job}{job}
-      <h3>Education</h3><h4>[Degree], [School]<span>[Years]</span></h4><p>[Focus, grade or award.]</p>
-      <h3>Skills</h3><h4>[Languages, frameworks, tools]</h4><p>[Your real PDF replaces this whole page.]</p>
-    </Paper>
+    <Paper id={id} title="Resume.pdf"><ResumeText /></Paper>
   );
 }
+export const ResumeText = () => <>
+  <h1>{SITE.name}</h1><p>{SITE.role} · [Email] · {SITE.city}</p>
+  <h3>Experience</h3>{job}{job}{job}
+  <h3>Education</h3><h4>[Degree], [School]<span>[Years]</span></h4><p>[Focus, grade or award.]</p>
+  <h3>Skills</h3><h4>[Languages, frameworks, tools]</h4><p>[Your real PDF replaces this whole page.]</p>
+</>;
 
 function Paper({ id, title, children }) {
   const [zoom, setZoom] = useState(1);
@@ -53,10 +55,11 @@ function Paper({ id, title, children }) {
 }
 
 // The file in Cave HD: the same person, the other job.
-export function NightResume({ id }) {
+export const NightResume = ({ id }) => <Paper id={id} title="Night Resume.pdf"><NightText /></Paper>;
+export function NightText() {
   const { open } = useDesktop();
   return (
-    <Paper id={id} title="Night Resume.pdf">
+    <>
       <h1>{SITE.fullName}</h1><p>Batman · Gotham City · Reach me by searchlight</p>
       <h3>Experience</h3>
       <h4>Batman, self-employed<span>Every night</span></h4><p>Founder and only employee. No sick days taken, several hidden.</p>
@@ -66,7 +69,7 @@ export function NightResume({ id }) {
       <h3>Skills</h3><h4>Night work, rope, leaving mid-conversation</h4><p>Also everything on the daytime resume.</p>
       <h3>References</h3><h4>Alfred, household</h4><p>Jim can confirm too, but only on the roof.</p>
       <p className="hire"><button className="btn blue" onClick={() => open('resume')}>Open the daytime resume</button></p>
-    </Paper>
+    </>
   );
 }
 
@@ -107,7 +110,7 @@ export const Note = ({ id, file }) => <TextFrame id={id} title={file.file}><pre>
 
 const { email, github, linkedin } = SITE.contact;
 const web = (url, blank) => url ? <a href={url} target="_blank" rel="noopener">{url.replace(/https?:\/\/(www\.)?/, '')}</a> : blank;
-const people = [
+export const people = [
   { name: SITE.name, me: true, role: SITE.role, group: 'My Card', rows: [
     ['email', email ? <a href={`mailto:${email}`}>{email}</a> : '[you@example.com]'], ['GitHub', web(github, '[github.com/you]')], ['LinkedIn', web(linkedin, '[linkedin.com/in/you]')],
     ['address', SITE.city], ['note', 'If urgent, look up. Someone will see the light.']] },
@@ -136,10 +139,10 @@ export function Contacts({ id }) {
   </>;
 }
 
-const skills = [...SITE.skills,
+export const skills = [...SITE.skills,
   { name: 'stealthd', kind: 'Not Responding', use: 'Ending conversations', seen: 'Ask the commissioner' },
   { name: 'sleep', kind: 'Suspended', use: 'Rarely used', seen: 'No results' }];
-const kinds = [['Languages', 'Language'], ['Frameworks', 'Framework'], ['Tools', 'Tool']];
+export const kinds = [['Languages', 'Language'], ['Frameworks', 'Framework'], ['Tools', 'Tool']];
 export function Skills({ id }) {
   const [kind, setKind] = useState('');
   const [query, setQuery] = useState('');

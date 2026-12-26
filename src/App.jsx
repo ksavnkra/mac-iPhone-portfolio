@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { apps } from './apps/index.jsx';
 import { SITE } from './content.js';
-import { calm, clamp, Desktop, openUrl, small, useLive } from './desktop.js';
+import { calm, clamp, Desktop, openUrl, small, useLive, useNotice, useSignal } from './desktop.js';
 import Dock from './Dock.jsx';
 import { genie } from './genie.js';
 import { appIcon, Icon } from './icons.jsx';
@@ -51,21 +51,14 @@ export default function App() {
   const [windows, setWindows, live] = useLive([]);
   const [finder, setFinder, liveFinder] = useLive({ place: 'Portfolio', view: 'grid', past: [], future: [], selected: 0, query: '' });
   const [panel, setPanel] = useState(null); // { menu | status | siri, button }
-  const [notice, setNotice] = useState(null);
+  const [notice, setNotice, notify] = useNotice();
   const [lock, setLock] = useState('locked'); // 'locked', 'leaving' while it fades, then null
   const [sticky, setSticky] = useState(true);
-  const [signal, setSignal] = useState(false);
+  const [signal, setSignal] = useSignal();
   const [toggles, setToggles] = useState({ wifi: true, bt: true, air: false, dnd: true, night: false });
   const [unread, setUnread] = useState(true); // Alfred's message
   const [brightness, setBrightness] = useState(100);
   const elements = useRef(new Map()).current;
-  const noticeTimer = useRef(0);
-
-  const notify = (image, title, text, target) => {
-    clearTimeout(noticeTimer.current);
-    setNotice({ image, title, text, target, key: Date.now() });
-    noticeTimer.current = setTimeout(() => setNotice(null), 5000);
-  };
   const music = useMusic(notify);
 
   // Built once: these read the latest state through `live`, so they never go stale.
@@ -167,14 +160,6 @@ export default function App() {
     addEventListener('keydown', onKey);
     return () => { removeEventListener('pointerdown', onDown); removeEventListener('keydown', onKey); };
   }, [panel]);
-
-  useEffect(() => {
-    if (!signal) return;
-    const back = (e) => { e.preventDefault(); e.stopPropagation(); setSignal(false); };
-    // The click that opened it must not also close it.
-    const timer = setTimeout(() => { addEventListener('click', back, true); addEventListener('keydown', back, true); }, 50);
-    return () => { clearTimeout(timer); removeEventListener('click', back, true); removeEventListener('keydown', back, true); };
-  }, [signal]);
 
   // Alfred writes shortly after the Mac is unlocked, until his message has been read.
   useEffect(() => {

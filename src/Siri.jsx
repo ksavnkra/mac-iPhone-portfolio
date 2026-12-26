@@ -20,7 +20,7 @@ const commands = [
   [/music|song|play|spotify/i, 'Playing your music. Something dark, I assume.', (d) => { d.open('spotify'); if (!d.music.playing) d.music.toggle(); }],
   [/contact|email|e-mail|reach|hire|linkedin|github/i, 'Here’s how to get in touch.', 'contact'],
   [/skill|language|framework|tool/i, 'Here are the skills.', 'skills'],
-  [/trash|bin|clue|secret/i, 'You didn’t get this from me.', 'trash'],
+  [/trash|bin|clue|secret|delete/i, 'You didn’t get this from me.', 'trash'],
   [/certificate/i, 'Here are the certificates.', 'certificates'],
   [/about|yourself|bio/i, 'Here’s the short version.', 'about'],
   [/help|what can/i, 'Try the guide.', 'help'],
@@ -45,6 +45,7 @@ export default function Siri({ listen: listenNow }) {
 
   const answer = (question, aloud) => {
     let [, reply, action] = commands.find(([pattern]) => pattern.test(question)) || unknown;
+    if (d.phone && action === 'help') [reply, action] = ['Everything is on the Home Screen.', 'home'];
     if (reply === secret) reply = denials[Math.min(asked++, 2)];
     setSaid({ question, reply });
     setText('');
@@ -78,7 +79,7 @@ export default function Siri({ listen: listenNow }) {
   };
 
   useEffect(() => {
-    input.current.focus();
+    if (!d.phone || !listenNow) input.current.focus(); // on a phone this opens the keyboard
     if (listenNow && Recognition) listen();
     return () => { clearTimeout(timer.current); const mic = ear.current; ear.current = null; mic?.abort(); };
   }, []);
@@ -91,7 +92,7 @@ export default function Siri({ listen: listenNow }) {
       </form>
       <div className="glass answer" aria-live="polite">
         {said ? <><p className="asked"><span>{said.question}</span></p><p className="reply">{said.reply}</p>{denials.includes(said.reply) && <button className="btn blue" onClick={() => { d.setPanel(null); d.open('resume'); }}>Open Resume</button>}</>
-          : <><h3>Try asking Siri</h3>{suggestions.map(([icon, ask]) => <button key={ask} onClick={() => answer(ask)}><img src={appIcon(icon)} alt="" />{ask}</button>)}</>}
+          : <><h3>Try asking Siri</h3>{(d.phone ? suggestions.map(([icon, ask]) => [icon, ask.replace('the Trash', 'Recently Deleted')]) : suggestions).map(([icon, ask]) => <button key={ask} onClick={() => answer(ask)}><img src={appIcon(icon)} alt="" />{ask}</button>)}</>}
       </div>
     </div>
   );

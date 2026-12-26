@@ -3,7 +3,7 @@ import { spawn } from 'node:child_process';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import assert from 'node:assert/strict';
-export async function open({ w = 1920, h = 1080, mobile = false, locked = false, url = process.env.URL || 'http://localhost:5173/', port = 9333 } = {}) {
+export async function open({ w = 1920, h = 1080, mobile = false, locked = false, iphone = false, screen = 0, url = process.env.URL || 'http://localhost:5173/', port = 9333 } = {}) {
   const dir = mkdtempSync(tmpdir() + '/portfolio-');
   const chrome = spawn('google-chrome', ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${dir}`, `--window-size=${w},${h}`, '--autoplay-policy=document-user-activation-required', '--no-first-run', '--mute-audio', 'about:blank'], { stdio: 'ignore' });
   // Each profile is up to 200 MB, so remove it even when a test fails.
@@ -16,8 +16,9 @@ export async function open({ w = 1920, h = 1080, mobile = false, locked = false,
     if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error') errors.push(m.params.entry.text + ' ' + (m.params.entry.url || '')); };
   const send = (method, params = {}) => new Promise(r => { wait.set(++n, r); ws.send(JSON.stringify({ id: n, method, params })); });
   await send('Runtime.enable'); await send('Log.enable'); await send('Page.enable');
-  await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile });
+  await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile, screenWidth: Math.max(w, screen), screenHeight: Math.max(h, screen) });
   if (mobile) await send('Emulation.setTouchEmulationEnabled', { enabled: true });
+  if (iphone) await send('Emulation.setUserAgentOverride', { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1' });
   await send('Page.navigate', { url }); 
   const sleep = ms => new Promise(r => setTimeout(r, ms)); await sleep(1500);
   const ev = async (expression) => { const r = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true }); if (r.result.exceptionDetails) throw new Error(r.result.exceptionDetails.exception?.description + '\n' + expression); return r.result.result.value; };

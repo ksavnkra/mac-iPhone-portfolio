@@ -6,8 +6,8 @@ import spotify from '../spotify.json';
 import { Lights } from '../Window.jsx';
 
 export const Cover = ({ src }) => <img className="cover" src={src} alt="" loading="lazy" />;
-const Face = () => <span className="face">{spotify.image ? <img src={spotify.image} alt="" /> : spotify.name[0].toUpperCase()}</span>;
-const Out = ({ url, ...rest }) => url && <a href={url} target="_blank" rel="noopener" {...rest} />;
+export const Face = () => <span className="face">{spotify.image ? <img src={spotify.image} alt="" /> : spotify.name[0].toUpperCase()}</span>;
+export const Out = ({ url, ...rest }) => url && <a href={url} target="_blank" rel="noopener" {...rest} />;
 export const Range = ({ value, max = 100, min = 0, ...rest }) => <input type="range" min={min} max={max} value={value} style={{ '--at': `${(value - min) / (max - min) * 100}%` }} {...rest} />;
 const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
@@ -60,7 +60,7 @@ function Shuffle() {
   return <button className="mode" aria-label="Shuffle" aria-pressed={music.shuffle} onClick={music.toggleShuffle}><Icon name="shuf" /></button>;
 }
 
-function Progress() {
+export function Progress() {
   const { music } = useDesktop();
   const [[at, total], setTime] = useState([0, 0]);
   useEffect(() => { const timer = setInterval(() => setTime(music.time()), 500); return () => clearInterval(timer); }, []);
@@ -69,7 +69,7 @@ function Progress() {
 }
 
 const Cards = ({ pick, sub }) => <div className="cards">{library.Playlists.map((l) => <button key={l.url || l.name} onClick={() => pick(l)}><Cover src={l.cover} /><b>{l.name}</b><span>{sub(l)}</span></button>)}</div>;
-const More = ({ count, url }) => count > 0 && <Out url={url} className="more">{count.toLocaleString('en-US')} more on Spotify</Out>;
+export const More = ({ count, url }) => count > 0 && <Out url={url} className="more">{count.toLocaleString('en-US')} more on Spotify</Out>;
 
 const Home = ({ pick }) => <div className="under homepage"><h1>Good evening</h1><Cards pick={pick} sub={(l) => [...new Set(l.tracks.map((t) => t.artists[0]))].slice(0, 3).join(', ')} /></div>;
 
@@ -78,7 +78,7 @@ const Profile = ({ pick }) => <>
   <div className="under homepage"><Out url={spotify.url} className="follow">Follow</Out><h2>Public Playlists</h2><Cards pick={pick} sub={(l) => `By ${l.by}`} /><More count={spotify.total - library.Playlists.length} url={spotify.url} /></div>
 </>;
 
-function List({ list }) {
+export function List({ list }) {
   const { music } = useDesktop();
   const mine = list.tracks.includes(music.now);
   const count = list.total ?? list.tracks.length; // Spotify's own count: the site has the first 30
