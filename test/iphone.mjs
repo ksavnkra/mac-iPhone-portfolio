@@ -7,7 +7,8 @@ const tap = async (sel, text) => { const [x, y] = await at(sel, text); await tou
 const swipe = async (x, y, up) => { await touch('touchStart', x, y); for (let i = 1; i <= 8; i++) await touch('touchMove', x, y - up * i / 8); await touch('touchEnd'); await sleep(750); };
 const here = `document.querySelector('.app h1,.app .nav b')?.textContent ?? (document.querySelector('.lock') ? 'locked' : 'home')`;
 
-await ok('an iPhone, not a Mac', `[document.title, !!document.querySelector('#dock')]`, ['Keshav’s iPhone', false]);
+await ok('an iPhone, not a Mac', `[document.title, !!document.querySelector('#dock')]`, ['Keshav Nakra | Keshav’s iPhone', false]);
+await ok('the name is the heading Google reads', `[...document.querySelectorAll('h1')].map(h=>h.textContent)`, ['Keshav Nakra']);
 await swipe(196, 400, 40); await ok('a short swipe does not unlock', here, 'locked');
 await tap('[aria-label=Torch]'); await ok('the torch lights the signal', `document.querySelector('.phone').classList.contains('lit')`); await tap('.when'); await ok('and off, still locked', `[document.querySelector('.phone').classList.contains('lit'), ${here}]`, [false, 'locked']);
 await swipe(196, 640, 300); await ok('swipe up unlocks', here, 'home');
@@ -43,7 +44,7 @@ await ok('no sideways scrolling', `document.documentElement.scrollWidth<=innerWi
 // Everyone else: the width decides, and changing it changes over.
 const size = async (width, height, mobile, agent = 'Mozilla/5.0 (X11; Linux x86_64) Chrome/150.0') => { await send('Emulation.setUserAgentOverride', { userAgent: agent }); await send('Emulation.setTouchEmulationEnabled', { enabled: mobile }); await send('Emulation.setDeviceMetricsOverride', { width, height, screenWidth: width, screenHeight: height, deviceScaleFactor: 1, mobile }); await sleep(1500); };
 await size(1200, 800, false); await send('Page.reload'); await sleep(1500); await ok('a wide window is the Mac', `!!document.querySelector('#dock')`);
-await size(500, 800, false); await ok('made narrow, it becomes the iPhone', `[document.title, !!document.querySelector('#dock')]`, ['Keshav’s iPhone', false]);
+await size(500, 800, false); await ok('made narrow, it becomes the iPhone', `[document.title, !!document.querySelector('#dock')]`, ['Keshav Nakra | Keshav’s iPhone', false]);
 await size(1200, 800, false); await ok('made wide, the Mac again', `!!document.querySelector('#dock')`);
-await size(412, 780, true); await ok('another phone gets the iPhone', `document.title`, 'Keshav’s iPhone'); await size(860, 360, true); await ok('sideways too', `document.title`, 'Keshav’s iPhone');
+await size(412, 780, true); await ok('another phone gets the iPhone', `document.title`, 'Keshav Nakra | Keshav’s iPhone'); await size(860, 360, true); await ok('sideways too', `document.title`, 'Keshav Nakra | Keshav’s iPhone');
 done();

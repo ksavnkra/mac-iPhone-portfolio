@@ -71,7 +71,7 @@ export default function IPhone() {
   }, []);
 
   useEffect(() => {
-    document.title = `${SITE.name}’s iPhone`;
+    document.title = `${SITE.fullName} | ${SITE.name}’s iPhone`;
     history.replaceState(start, '');
     addEventListener('popstate', actions.popped);
     return () => removeEventListener('popstate', actions.popped);
@@ -137,7 +137,7 @@ function LockScreen({ leaving, unlock, torch }) {
     <section ref={ref} className={`lock ${leaving ? 'leaving' : ''}`} aria-label="Lock Screen" onPointerDown={(e) => { if (!extra(e)) drag(e); }} onClick={(e) => { if (!extra(e) && !leaving) unlock(); }}>
       <div className="when"><p>{now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })}</p>
         <strong>{now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }).replace(/ [AP]M/, '')}</strong>
-        <b>{toggles.night ? name : SITE.fullName}</b></div>
+        <h1>{toggles.night ? name : SITE.fullName}</h1></div>
       {unread && <Notification image={appIcon('messages')} title="Alfred" onClick={() => unlock('messages')}>{SITE.chat.at(-1)[1]}</Notification>}
       <div className="torch"><button className="glass" aria-label="Torch" onClick={torch}><Icon name="torch" /></button><button className="open">Swipe up to open</button><button className="glass" aria-label="Photos" onClick={() => unlock('photos')}><Icon name="camera" /></button></div>
     </section>

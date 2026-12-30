@@ -34,4 +34,5 @@ await p.key(' ', 'Space', 32, ' '); await p.sleep(400);
 await ok('Space picks nothing', menuState, [true, 'menuitem', before]);
 await p.key('Enter', 'Enter', 13, '\r'); await p.sleep(600);
 await ok('Enter picks the item', `[!!document.querySelector('.menu'), !!document.querySelector('.win[data-id=help]')]`, [false, true]);
+await ok('search engines get the full name, and no placeholders', `(()=>{const [site, page]=JSON.parse(document.querySelector('[type="application/ld+json"]').textContent)['@graph'];return [document.title.startsWith('Keshav Nakra'), site.name, page.mainEntity.name, document.querySelector('[rel=canonical]').href, /\\[[A-Z]/.test(document.head.innerHTML.replace(/<style[^]*?<\\/style>/g, ''))]})()`, [true, 'Keshav Nakra', 'Keshav Nakra', 'https://www.n4kr4.in/', false]);
 done();
