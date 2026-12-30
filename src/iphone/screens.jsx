@@ -81,7 +81,7 @@ function Contact({ which = 0 }) {
   const email = p.me && SITE.contact.email;
   return (
     <Page title={called} large={false} className="contact">
-      {p.me && SITE.photo ? <img className="photo" src={SITE.photo} alt={SITE.name} /> : <Letter of={called} />}
+      <Letter of={called} />
       <h1>{called}</h1><p>{p.role}</p>
       <div className="acts">
         <button disabled={p.name !== 'Alfred'} onClick={() => open('messages')}><Icon name="msg" />message</button><button disabled><Icon name="phone" />call</button><button disabled><Icon name="vid" />video</button>

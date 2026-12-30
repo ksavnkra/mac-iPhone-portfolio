@@ -127,7 +127,7 @@ export function Contacts({ id }) {
     <div className="main">
       <div className="toolbar bare" data-drag><span className="narrow"><Lights id={id} /></span></div>
       <div className="card">
-        {!person.me ? <span className="photo initial">{person.name[0]}</span> : SITE.photo ? <img className="photo" src={SITE.photo} alt={SITE.name} /> : <span className="photo">[Photo]</span>}
+        <span className="photo initial">{(person.me ? name : person.name)[0]}</span>
         <h1>{person.me ? name : person.name}</h1><p>{person.role}</p>
         <div className="rounds">
           {[['msg', 'message'], ['phone', 'call'], ['vid', 'video']].map(([icon, label]) => <button key={label} className="round" disabled={icon !== 'msg' || person.name !== 'Alfred'} onClick={() => start('messages')}><span><Icon name={icon} /></span>{label}</button>)}

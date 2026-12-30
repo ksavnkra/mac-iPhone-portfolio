@@ -4,7 +4,6 @@ export const SITE = {
   fullName: 'Keshav Nakra', // shown on the lock screen
   role: '[Your role]',
   city: '[Your city]',
-  photo: 'assets/me.webp', // lock screen and Contact card, e.g. 'assets/me.png'
 
   about: [
     '[Two or three sentences: who you are, what you build, and what you are looking for.]',

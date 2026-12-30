@@ -41,7 +41,7 @@ noscript{position:absolute;inset:40% 0 auto;text-align:center}
 #lock.leaving{opacity:0;transform:scale(1.04);pointer-events:none}
 #lock .date{font-size:2rem;font-weight:600;text-shadow:0 1px .8rem rgba(0,0,0,.35)}
 #lock .time-now{font-size:10.4rem;line-height:1.05;font-weight:700;letter-spacing:-.3rem;font-variant-numeric:tabular-nums;color:rgba(255,255,255,.88);text-shadow:0 .2rem 2.4rem rgba(0,0,0,.35)}
-#lock .photo{width:7.2rem;height:7.2rem;margin:auto 0 1rem;font-size:1.3rem;box-shadow:0 0 0 1.5px rgba(255,255,255,.35),0 .6rem 2rem rgba(0,0,0,.5)}
+#lock .photo{width:7.2rem;height:7.2rem;margin:auto 0 1rem;font-size:3.2rem;box-shadow:0 0 0 1.5px rgba(255,255,255,.35),0 .6rem 2rem rgba(0,0,0,.5)}
 #lock b{font-size:1.5rem;font-weight:600;text-shadow:0 1px .6rem rgba(0,0,0,.6)}
 #lock .hint{margin-top:.5rem;font-size:1.25rem;color:rgba(255,255,255,.8);text-shadow:0 1px .6rem rgba(0,0,0,.6)}
 #bar,#dock{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
