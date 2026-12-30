@@ -14,7 +14,7 @@ const menus = {
   File: [['Open Resume', '⌘R', 'resume'], ['Download Resume', '⌘S', have(SITE.resume, 'download')], '-', ['New Finder Window', '⌘N', 'portfolio'], ['Close Window', '⌘W', 'close'], '-', ['Find', '⌘F', 'search']],
   Edit: [['About Me', '⌘E', 'about'], '-', ['Undo', '⌘Z', 'cmd:undo'], ['Cut', '⌘X', 'cmd:cut'], ['Copy', '⌘C', 'cmd:copy'], ['Select All', '⌘A', 'cmd:selectAll'], '-', ['Start Dictation…', '', 'siri'], ['Emoji & Symbols']],
   View: [['Projects in Gallery', '⌘4', 'projects'], '-', ['as Icons', '⌘1', 'view:grid'], ['as List', '⌘2', 'view:list'], ['as Columns', '⌘3', 'view:cols'], '-', ['Show or Hide Sidebar', '⌃⌘S', 'sidebar'], ['Enter Full Screen', '', 'fullscreen']],
-  Go: [['Contact', '⇧⌘C', 'contact'], '-', ['Portfolio', '⇧⌘H', 'portfolio'], ['Projects', '⇧⌘P', 'projects'], ['Certificates', '', 'certificates'], '-', ['GitHub', '', have(SITE.contact.github, 'github')], ['LinkedIn', '', have(SITE.contact.linkedin, 'linkedin')], '-', ['The Cave', '', 'cave']],
+  Go: [['Contact', '⇧⌘C', 'contact'], '-', ['Portfolio', '⇧⌘H', 'portfolio'], ['Projects', '⇧⌘P', 'projects'], '-', ['GitHub', '', have(SITE.contact.github, 'github')], ['LinkedIn', '', have(SITE.contact.linkedin, 'linkedin')], '-', ['The Cave', '', 'cave']],
   Window: [['Skills', '⌥⌘S', 'skills'], '-', ['Minimize', '⌘M', 'minimize'], ['Zoom', '', 'zoom'], ['Center', '', 'center']],
   Help: [['Mac User Guide', '⌘?', 'help'], '-', ['Ask Siri', '', 'siri'], '-', ['Who Owns This Mac?']],
 };

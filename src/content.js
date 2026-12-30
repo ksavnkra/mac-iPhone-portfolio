@@ -20,8 +20,6 @@ export const SITE = {
     { name: '[Project three]', text: '[What it does, who it is for, and your part in it.]', kind: '[Web app]', tools: '[Tools]', year: '[Year]', night: '[The same project as a Gotham case: who was in trouble, what you built, how it ended.]', image: '', url: '', code: '' },
   ],
 
-  certificates: [{ name: '[Certificate one]', url: '' }, { name: '[Certificate two]', url: '' }],
-
   // kind must be Language, Framework or Tool: the tabs filter on it.
   skills: [
     { name: '[Language 1]', kind: 'Language', use: '[What you build with it]', seen: '[Project one]' },

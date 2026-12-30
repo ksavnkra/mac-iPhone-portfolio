@@ -131,7 +131,7 @@ export default function App() {
 
     const onActive = (fn) => () => { const id = frontmost(live.current); if (id) fn(id); };
     const named = {
-      portfolio: () => finderGo('Portfolio'), projects: () => finderGo('Projects'), certificates: () => finderGo('Certificates'), trash: () => finderGo('Trash'), cave: () => finderGo('Cave HD'),
+      portfolio: () => finderGo('Portfolio'), projects: () => finderGo('Projects'), trash: () => finderGo('Trash'), cave: () => finderGo('Cave HD'),
       siri: () => setPanel({ siri: 'listen' }), search: () => setPanel({ siri: 'type' }), signal: () => setSignal(true), night: () => setToggles((t) => ({ ...t, night: true })), day: () => setToggles((t) => ({ ...t, night: false })),
       github: () => openUrl(SITE.contact.github), linkedin: () => openUrl(SITE.contact.linkedin),
       download: () => Object.assign(document.createElement('a'), { href: SITE.resume, download: '' }).click(),

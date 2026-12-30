@@ -21,7 +21,6 @@ const commands = [
   [/contact|email|e-mail|reach|hire|linkedin|github/i, 'Here’s how to get in touch.', 'contact'],
   [/skill|language|framework|tool/i, 'Here are the skills.', 'skills'],
   [/trash|bin|clue|secret|delete/i, 'You didn’t get this from me.', 'trash'],
-  [/certificate/i, 'Here are the certificates.', 'certificates'],
   [/about|yourself|bio/i, 'Here’s the short version.', 'about'],
   [/help|what can/i, 'Try the guide.', 'help'],
   [/light|signal/i, 'Turning it on.', 'signal'],

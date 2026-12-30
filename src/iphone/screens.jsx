@@ -98,7 +98,6 @@ const Skills = () => (
     <Group key={title} title={title}>{skills.filter((s) => kind ? s.kind === kind : !kinds.some(([, k]) => k === s.kind)).map((s) => <Row key={s.name} label={s.name} sub={s.use} value={s.seen} />)}</Group>
   ))}</Page>
 );
-const Certificates = () => <Page title="Certificates"><Group>{SITE.certificates.map((c) => <Row key={c.name} label={c.name}><LinkButton label="View" url={c.url} /></Row>)}</Group></Page>;
 
 function Messages() {
   const { back } = useDesktop();
@@ -163,6 +162,6 @@ function Settings() {
 }
 
 const screens = {
-  resume: Resume, nightresume: Night, projects: Projects, project: Project, about: About, contact: Contact, person: Contact, skills: Skills, certificates: Certificates,
+  resume: Resume, nightresume: Night, projects: Projects, project: Project, about: About, contact: Contact, person: Contact, skills: Skills,
   messages: Messages, spotify: Spotify, photos: Photos, photo: Photo, files: Files, place: Place, file: TextFile, calendar: Calendar, settings: Settings,
 };

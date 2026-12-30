@@ -59,7 +59,7 @@ export default function IPhone() {
       setPanel(null);
       change(e.state ?? start, e.hasUAVisualTransition); // Safari already animated its own swipe
     };
-    const finderGo = (place) => open({ Projects: 'projects', Certificates: 'certificates' }[place] || `place:${place}`);
+    const finderGo = (place) => open(place === 'Projects' ? 'projects' : `place:${place}`);
     const named = {
       home, quit: home, trash: () => finderGo('Trash'), cave: () => finderGo('Cave HD'), portfolio: () => finderGo('Portfolio'),
       siri: () => setPanel({ siri: 'listen' }), search: () => setPanel({ siri: 'type' }),
@@ -145,8 +145,7 @@ function LockScreen({ leaving, unlock, torch }) {
 }
 
 const files = <svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" rx="15" fill="#fff" /><path d="M11 21a4 4 0 0 1 4-4h10l4 4h18a4 4 0 0 1 4 4v3H11z" fill="#1c8ef9" /><path d="M11 26h40v17a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4z" fill="#54b4ff" /></svg>;
-const wallet = <svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" rx="15" fill="#1c1c1e" /><rect x="10" y="13" width="42" height="14" rx="4" fill="#0a84ff" /><rect x="10" y="19" width="42" height="14" rx="4" fill="#ffb800" /><rect x="10" y="25" width="42" height="14" rx="4" fill="#30d158" /><path d="M10 33h12c3 0 4 5 9 5s6-5 9-5h12v13a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z" fill="#d8d8dc" /></svg>;
-const grid = [['resume', 'Resume', 'preview'], ['about', 'About Me', 'notes'], ['skills', 'Skills', 'activity-monitor'], ['certificates', 'Certificates', wallet],
+const grid = [['resume', 'Resume', 'preview'], ['about', 'About Me', 'notes'], ['skills', 'Skills', 'activity-monitor'],
   ['photos', 'Photos', 'photos'], ['files', 'Files', files], ['siri', 'Siri', 'siri'], ['settings', 'Settings', 'system-settings']];
 const dock = [['projects', 'Projects', 'safari'], ['messages', 'Messages', 'messages'], ['contact', 'Contact', 'mail'], ['spotify', 'Spotify', 'spotify']];
 

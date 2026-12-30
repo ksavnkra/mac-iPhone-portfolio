@@ -8,7 +8,7 @@ import { places } from './files.jsx';
 const views = [['grid', 'Icons'], ['list', 'List'], ['cols', 'Columns'], ['gal', 'Gallery']];
 const sections = [
   [null, [['clock', 'Recents'], ['folder', 'Shared']]],
-  ['Favorites', [['home', 'Portfolio'], ['folder', 'Projects'], ['folder', 'Certificates']]],
+  ['Favorites', [['home', 'Portfolio'], ['folder', 'Projects']]],
   ['Locations', [['cloud', 'iCloud Drive'], ['folder', 'Cave HD'], ['globe', 'Network'], ['trash', 'Trash']]],
 ];
 
