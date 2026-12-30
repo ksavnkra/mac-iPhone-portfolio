@@ -21,24 +21,12 @@ export function AboutMac({ id }) {
   );
 }
 
-const job = <><h4>[Job title], [Company]<span>[Years]</span></h4><p>[What you did and what changed because of it.]</p></>;
-export function Resume({ id }) {
-  if (SITE.resume) return (
-    <div className="main">
-      <Toolbar id={id} title="Resume.pdf" sub="PDF document"><a className="pill" href={SITE.resume} download aria-label="Download" title="Download"><span><Icon name="dl" /></span></a></Toolbar>
-      <iframe src={SITE.resume} title="Resume" />
-    </div>
-  );
-  return (
-    <Paper id={id} title="Resume.pdf"><ResumeText /></Paper>
-  );
-}
-export const ResumeText = () => <>
-  <h1>{SITE.name}</h1><p>{SITE.role} · [Email] · {SITE.city}</p>
-  <h3>Experience</h3>{job}{job}{job}
-  <h3>Education</h3><h4>[Degree], [School]<span>[Years]</span></h4><p>[Focus, grade or award.]</p>
-  <h3>Skills</h3><h4>[Languages, frameworks, tools]</h4><p>[Your real PDF replaces this whole page.]</p>
-</>;
+export const Resume = ({ id }) => (
+  <div className="main">
+    <Toolbar id={id} title="Resume.pdf" sub="PDF document"><a className="pill" href={SITE.resume} download aria-label="Download" title="Download"><span><Icon name="dl" /></span></a></Toolbar>
+    <iframe src={`${SITE.resume}#toolbar=0&navpanes=0`} title="Resume" />
+  </div>
+);
 
 function Paper({ id, title, children }) {
   const [zoom, setZoom] = useState(1);
@@ -109,10 +97,10 @@ export const Picture = ({ id, file }) => (
 export const Note = ({ id, file }) => <TextFrame id={id} title={file.file}><pre>{file.text}</pre></TextFrame>;
 
 const { email, github, linkedin } = SITE.contact;
-const web = (url, blank) => url ? <a href={url} target="_blank" rel="noopener">{url.replace(/https?:\/\/(www\.)?/, '')}</a> : blank;
+const web = (url) => <a href={url} target="_blank" rel="noopener">{url.replace(/https?:\/\/(www\.)?/, '')}</a>;
 export const people = [
   { name: SITE.name, me: true, role: SITE.role, group: 'My Card', rows: [
-    ['email', email ? <a href={`mailto:${email}`}>{email}</a> : '[you@example.com]'], ['GitHub', web(github, '[github.com/you]')], ['LinkedIn', web(linkedin, '[linkedin.com/in/you]')],
+    ['email', <a href={`mailto:${email}`}>{email}</a>], ['GitHub', web(github)], ['LinkedIn', web(linkedin)],
     ['address', SITE.city], ['note', 'If urgent, look up. Someone will see the light.']] },
   { name: 'Alfred', group: 'A', role: 'Household', rows: [['mobile', 'Always answers'], ['note', 'Do not tell him about the ribs.']] },
   { name: 'Jim', label: 'Jim (roof only)', group: 'J', role: 'Works nights', rows: [['address', 'Roof only'], ['note', 'Turn around mid-sentence and leave. He expects it.']] },

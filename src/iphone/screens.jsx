@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { places } from '../apps/files.jsx';
 import { CaveLock, LinkButton, share } from '../apps/Finder.jsx';
-import { kinds, NightText, people, ResumeText, skills, specs } from '../apps/small.jsx';
+import { kinds, NightText, people, skills, specs } from '../apps/small.jsx';
 import { SITE } from '../content.js';
 import { useDesktop } from '../desktop.js';
 import { Icon } from '../icons.jsx';
@@ -41,9 +41,7 @@ const Row = ({ icon, label, sub, value, onClick, children }) => {
 const shot = (p) => p.image ? <img className="shot" src={p.image} alt={`Screenshot of ${p.name}`} /> : <span className="shot">[Screenshot]</span>;
 
 // Safari shows only the first page of a PDF inside another page, so there is also a button that opens it on its own.
-const Resume = () => SITE.resume
-  ? <Page title="Resume.pdf" large={false} right={<a className="btn blue" href={SITE.resume} target="_blank" rel="noopener">Open</a>}><iframe src={SITE.resume} title="Resume" /></Page>
-  : <Page title="Resume.pdf" large={false}><article className="page"><ResumeText /></article></Page>;
+const Resume = () => <Page title="Resume.pdf" large={false} right={<a className="btn blue" href={SITE.resume} target="_blank" rel="noopener">Open</a>}><iframe src={SITE.resume} title="Resume" /></Page>;
 const Night = () => <Page title="Night Resume.pdf" large={false}><article className="page"><NightText /></article></Page>;
 
 function Projects() {

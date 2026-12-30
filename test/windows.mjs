@@ -1,6 +1,8 @@
 // Run 'npm run dev' first, then 'npm test'.
 import { open, kit, active, place, count } from './chrome.mjs';
+import { SITE } from '../src/content.js';
 const p = await open({ port: 9402, locked: true }); const { ok, text, menu, done } = kit(p); const { click, key, sleep, ev } = p;
+await ok('nothing is left in [square brackets]', JSON.stringify(/\[[A-Z]/.test(JSON.stringify(SITE))), false); await ok('every picture and the resume are there', `Promise.all(${JSON.stringify([SITE.resume, ...SITE.projects.map((x) => x.image)])}.map(u=>fetch(u).then(r=>/pdf|image/.test(r.headers.get('content-type'))))).then(a=>a.every(Boolean))`);
 await ok('starts locked', `document.querySelector('.hint').textContent==='Click to Unlock' && !!document.querySelector('#dock').closest('[inert]')`);
 await click('#lock'); await sleep(700); await ok('click unlocks', `!document.querySelector('#lock') && !document.querySelector('#dock').closest('[inert]')`);
 await ok('note on the desktop', `document.querySelector('#sticky').textContent.includes('Are you Batman?')`); await menu('apple','Lock Screen'); await ok('menu locks', `!!document.querySelector('#lock')`); await key('Enter','Enter',13,'\r'); await sleep(700); await ok('Enter unlocks', `!!document.querySelector('#lock')`, false);

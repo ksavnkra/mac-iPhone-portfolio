@@ -1,37 +1,62 @@
-// Everything personal lives here. Replace anything in [square brackets].
+// Everything personal lives here.
 export const SITE = {
   name: 'Keshav',
   fullName: 'Keshav Nakra', // shown on the lock screen
-  role: '[Your role]',
-  city: '[Your city]',
+  role: 'Software Engineer, Full-Stack and Backend Developer',
+  city: 'Alwar, Rajasthan',
 
   about: [
-    '[Two or three sentences: who you are, what you build, and what you are looking for.]',
-    '[One short paragraph about the work you are proudest of.]',
+    'I’m a final-year computer science student at Chitkara University and an intern at Envision AI Tech in Alwar. I build web apps from the database to the interface. I graduate in June 2027 and I’m looking for a full-time software job from then on.',
+    'The work I’m proudest of is Angelia, a service that delivers webhooks. I tested it by killing its workers and its queue while 500 events came in. All 500 still arrived.',
     'That is by day, anyway. Nights are private.',
   ],
 
   // image: a screenshot, e.g. 'assets/projects/one.png'. url and code: links, or '' to grey the button out.
   // night: the same project told as a Gotham case, for the resume in Cave HD.
   projects: [
-    { name: '[Project one]', text: '[What it does, who it is for, and your part in it.]', kind: '[Web app]', tools: '[Tools]', year: '[Year]', night: '[The same project as a Gotham case: who was in trouble, what you built, how it ended.]', image: '', url: '', code: '' },
-    { name: '[Project two]', text: '[What it does, who it is for, and your part in it.]', kind: '[Web app]', tools: '[Tools]', year: '[Year]', night: '[The same project as a Gotham case: who was in trouble, what you built, how it ended.]', image: '', url: '', code: '' },
-    { name: '[Project three]', text: '[What it does, who it is for, and your part in it.]', kind: '[Web app]', tools: '[Tools]', year: '[Year]', night: '[The same project as a Gotham case: who was in trouble, what you built, how it ended.]', image: '', url: '', code: '' },
+    {
+      name: 'Dialogos', kind: 'Web app', year: '2026', tools: 'TypeScript, React, WebRTC, Yjs, Fastify, PostgreSQL',
+      text: 'An interview room for two: a video call and one shared code editor. You both type at once and run the code in six languages. If the call drops, you keep typing.',
+      night: 'Two people had to talk and the line kept going dead. I gave them one room, two seats and one page to write on. The line went dead again. Nobody lost a word.',
+      image: 'assets/projects/dialogos.webp', url: 'https://dialogos.n4kr4.in', code: 'https://github.com/ksavnkra/Dialogos',
+    },
+    {
+      name: 'Angelia', kind: 'Web app', year: '2026', tools: 'TypeScript, React, Fastify, BullMQ, Redis, PostgreSQL',
+      text: 'A webhook delivery service. An app posts an event once. Angelia sends it to everyone who asked, tries again when one fails, and keeps every attempt on record.',
+      night: 'Messages left Gotham and never arrived. Now each one is sent again until it lands. Then somebody kept cutting the power. That was me, testing.',
+      image: 'assets/projects/angelia.webp', url: 'https://angelia.n4kr4.in', code: 'https://github.com/ksavnkra/Angelia',
+    },
+    {
+      name: 'NIT', kind: 'Command line tool', year: '2026', tools: 'C++, OpenSSL',
+      text: 'A small version control system, inspired by Git. It stages and commits files, and keeps each one under its SHA-1 hash, so the same content is saved only once.',
+      night: 'Somebody kept changing the evidence. Now every file is kept under its own fingerprint. Change one letter and the fingerprint gives you away.',
+      image: 'assets/projects/nit.webp', url: '', code: 'https://github.com/ksavnkra/NIT',
+    },
   ],
 
   // kind must be Language, Framework or Tool: the tabs filter on it.
   skills: [
-    { name: '[Language 1]', kind: 'Language', use: '[What you build with it]', seen: '[Project one]' },
-    { name: '[Language 2]', kind: 'Language', use: '[What you build with it]', seen: '[Project two]' },
-    { name: '[Framework 1]', kind: 'Framework', use: '[What you build with it]', seen: '[Project one]' },
-    { name: '[Framework 2]', kind: 'Framework', use: '[What you build with it]', seen: '[Project three]' },
-    { name: '[Tool 1]', kind: 'Tool', use: '[What you use it for]', seen: '[Project two]' },
-    { name: '[Tool 2]', kind: 'Tool', use: '[What you use it for]', seen: '[Project three]' },
+    { name: 'TypeScript', kind: 'Language', use: 'Both sides of my web apps', seen: 'Dialogos, Angelia' },
+    { name: 'JavaScript', kind: 'Language', use: 'This portfolio', seen: 'This Mac' },
+    { name: 'Python', kind: 'Language', use: 'Scripts and automation', seen: 'Ask me' },
+    { name: 'C++', kind: 'Language', use: 'Systems programming, data structures', seen: 'NIT' },
+    { name: 'Java', kind: 'Language', use: 'Object-oriented programming', seen: 'Ask me' },
+    { name: 'SQL', kind: 'Language', use: 'Tables, queries and transactions', seen: 'Dialogos, Angelia' },
+    { name: 'React', kind: 'Framework', use: 'Interfaces, like this one', seen: 'This Mac' },
+    { name: 'Node.js', kind: 'Framework', use: 'Servers, queues and live connections', seen: 'Dialogos, Angelia' },
+    { name: 'Express', kind: 'Framework', use: 'REST APIs with login', seen: 'GitHub' },
+    { name: 'PostgreSQL', kind: 'Tool', use: 'The data behind my apps', seen: 'Dialogos, Angelia' },
+    { name: 'MongoDB', kind: 'Tool', use: 'The data of a shop billing system', seen: 'GitHub' },
+    { name: 'Redis', kind: 'Tool', use: 'Job queues', seen: 'Angelia' },
+    { name: 'Docker', kind: 'Tool', use: 'Running a whole app on one server', seen: 'Dialogos, Angelia' },
+    { name: 'AWS', kind: 'Tool', use: 'Cloud basics', seen: 'Ask me' },
+    { name: 'Git', kind: 'Tool', use: 'Every project. I also wrote a small one', seen: 'NIT' },
+    { name: 'Postman', kind: 'Tool', use: 'Testing REST APIs', seen: 'Ask me' },
   ],
 
-  resume: '', // put the PDF next to index.html and write its name here, e.g. 'resume.pdf'
+  resume: 'Keshav-Nakra-Resume.pdf', // in public/. Its text is design/resume.html, which says how to print it again
 
-  contact: { email: '', github: '', linkedin: '' },
+  contact: { email: 'keshav10.nakra@gmail.com', github: 'https://github.com/ksavnkra', linkedin: 'https://www.linkedin.com/in/ksavnkra' },
 
   // Spotify shows what is in spotify.json. After changing playlists on Spotify, copy them in again with
   // npm run spotify -- https://open.spotify.com/user/q0oqu6cmwfm61m3ryo5knei93

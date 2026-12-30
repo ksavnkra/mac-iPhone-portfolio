@@ -13,7 +13,7 @@ await swipe(196, 400, 40); await ok('a short swipe does not unlock', here, 'lock
 await tap('[aria-label=Torch]'); await ok('the torch lights the signal', `document.querySelector('.phone').classList.contains('lit')`); await tap('.when'); await ok('and off, still locked', `[document.querySelector('.phone').classList.contains('lit'), ${here}]`, [false, 'locked']);
 await swipe(196, 640, 300); await ok('swipe up unlocks', here, 'home');
 
-await tap('[data-app=projects]'); await ok('tap opens an app', here, 'Projects'); await tap('.proj'); await ok('and a page in it', here, '[Project one]');
+await tap('[data-app=projects]'); await ok('tap opens an app', here, 'Projects'); await tap('.proj'); await ok('and a page in it', here, 'Dialogos');
 await tap('[aria-label=Back]'); await ok('back button', here, 'Projects'); await tap('.proj'); await ev('history.back()'); await sleep(650); await ok('the browser’s own back does the same', here, 'Projects');
 await swipe(196, 703, 30); await ok('a short swipe stays in the app', here, 'Projects'); await tap('.proj'); await swipe(196, 703, 250); await ok('swipe up goes home from any depth', here, 'home');
 await tap('[data-app=skills]'); await ev(`document.querySelector('.homebar').click();document.querySelector('.homebar').click()`); await sleep(750); await ok('two taps on the home bar stay on the site', `[${here}, history.state.n]`, ['home', 0]);

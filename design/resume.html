@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- The resume. After a change, print it again from the portfolio's folder:
+     google-chrome --headless --no-pdf-header-footer --print-to-pdf=public/Keshav-Nakra-Resume.pdf design/resume.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Keshav Nakra, Software Engineer</title>
+<style>
+  @page { size: A4; margin: 11mm 14mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font: 9.3pt/1.36 Arial, 'Liberation Sans', sans-serif; color: #1d1d1f; }
+  a { color: inherit; text-decoration: none; }
+  h1 { font-size: 23pt; line-height: 1.1; font-weight: 700; letter-spacing: -.02em; }
+  .role { margin-top: 1.2mm; font-size: 11pt; }
+  .reach { display: flex; flex-wrap: wrap; gap: 0 4.2mm; margin-top: 1.6mm; color: #45454a; }
+  h2 { margin: 3.8mm 0 1.6mm; padding-bottom: .9mm; border-bottom: .3mm solid #1d1d1f; font-size: 11.5pt; font-weight: 700; }
+  .row { display: flex; justify-content: space-between; gap: 6mm; }
+  .row span { flex: none; color: #45454a; }
+  h3 { font-size: 10pt; font-weight: 700; }
+  article + article { margin-top: 2.2mm; }
+  .with { color: #45454a; }
+  ul { margin-top: .7mm; padding-left: 4mm; }
+  li { margin-top: .5mm; }
+  dl { display: grid; grid-template-columns: 27mm 1fr; gap: .7mm 0; }
+  dt { font-weight: 700; }
+</style>
+</head>
+<body>
+<h1>Keshav Nakra</h1>
+<p class="role">Software Engineer, Full-Stack and Backend Developer</p>
+<p class="reach"><span>Alwar, Rajasthan, India</span> <a href="mailto:keshav10.nakra@gmail.com">keshav10.nakra@gmail.com</a> <a href="https://www.n4kr4.in">n4kr4.in</a> <a href="https://github.com/ksavnkra">github.com/ksavnkra</a> <a href="https://www.linkedin.com/in/ksavnkra">linkedin.com/in/ksavnkra</a> <a href="https://leetcode.com/u/nakra_keshav/">leetcode.com/u/nakra_keshav</a></p>
+
+<h2>Profile</h2>
+<p>Final-year computer science student who builds web apps from the database to the interface, and tests what happens when parts of them fail. Graduating in June 2027 and looking for a full-time software job from then on.</p>
+
+<h2>Experience</h2>
+<article><div class="row"><h3>Intern, Envision AI Tech LLP, Alwar</h3><span>October 2026 to present</span></div></article>
+<article><div class="row"><h3>Campus Ambassador (internship), PreGrad, Rajpura</h3><span>February to March 2024</span></div>
+<ul><li>Ran outreach and events on campus, together with technical and non-technical teams.</li></ul></article>
+
+<h2>Projects</h2>
+<article><div class="row"><h3>Dialogos, an online interview room</h3><span><a href="https://dialogos.n4kr4.in">dialogos.n4kr4.in</a>, <a href="https://github.com/ksavnkra/Dialogos">code</a></span></div>
+<p class="with">TypeScript, React, WebRTC, Yjs (CRDT), Fastify, PostgreSQL, Docker</p>
+<ul><li>Built a room for two people with a direct video call and one shared code editor, in which both can type at the same time.</li>
+<li>Runs the code in six languages in a sandbox on the server and shows the output to both.</li>
+<li>Made calls survive bad networks: in 12 of 12 tests on one laptop the call came back after 8 to 9 seconds offline, in a median of 0.65 seconds.</li></ul></article>
+<article><div class="row"><h3>Angelia, a webhook delivery service</h3><span><a href="https://angelia.n4kr4.in">angelia.n4kr4.in</a>, <a href="https://github.com/ksavnkra/Angelia">code</a></span></div>
+<p class="with">TypeScript, React, Fastify, BullMQ, Redis, PostgreSQL, Docker</p>
+<ul><li>Takes an event once and sends it, signed, to every subscriber, with up to 10 tries over about a day and a record of each.</li>
+<li>Killed the workers and Redis (kill -9) while 500 events came in: all 500 reached every working endpoint.</li>
+<li>Accepted 200 events a second in a load test on one laptop, 95% of them within 2.3 ms.</li></ul></article>
+<article><div class="row"><h3>NIT, a small version control system</h3><span><a href="https://github.com/ksavnkra/NIT">github.com/ksavnkra/NIT</a></span></div>
+<p class="with">C++, OpenSSL</p>
+<ul><li>Wrote a command line tool inspired by Git, with init, add, commit, hash-object and cat-file.</li>
+<li>Keeps each file under its SHA-1 hash (content-addressable storage), so the same content is saved only once.</li></ul></article>
+
+<h2>Skills</h2>
+<dl><dt>Languages</dt><dd>TypeScript, JavaScript, Python, C++, Java, SQL</dd>
+<dt>Web</dt><dd>React, Node.js, Express, REST APIs, JWT authentication, HTML, CSS</dd>
+<dt>Data and tools</dt><dd>PostgreSQL, MongoDB, Redis, Docker, AWS, Git, Postman</dd>
+<dt>Foundations</dt><dd>Data structures and algorithms, object-oriented programming, operating systems, databases, computer networks</dd></dl>
+
+<h2>Education</h2>
+<article><div class="row"><h3>Chitkara University, B.E. in Computer Science and Engineering</h3><span>August 2023 to June 2027 (expected)</span></div>
+<p class="with">Rajpura, Punjab. CGPA 8.78</p>
+<ul><li>Chosen for the University Coding Academy, a selective coding group, after three rounds: a test, an algorithms round and an interview.</li></ul></article>
+<article><div class="row"><h3>Asian Public School, Sohna, Haryana: high school</h3><span>April 2021 to March 2023</span></div></article>
+
+<h2>Achievements</h2>
+<ul><li>Solved more than 500 data structures and algorithms problems on LeetCode and other platforms, more than 250 of them medium or hard.</li></ul>
+</body>
+</html>
